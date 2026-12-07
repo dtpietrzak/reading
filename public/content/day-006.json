@@ -1,0 +1,172 @@
+{
+ "day": 6,
+ "stories": [
+  {
+   "id": "d006-s1",
+   "title": "Whitewater",
+   "genre": "adventure",
+   "words": 404,
+   "text": [
+    "The guide had warned them about the weather, but on the morning they pushed off from the landing, the sky over the Kettle River was a clean, cloudless blue. Eli and his father paddled the first canoe; his uncle Ray and cousin June followed in the second. They had planned this trip for a year: three days, forty miles, and one stretch of rapids the locals called the Staircase.",
+    "The first day was perfect. They saw a bald eagle snatch a fish from the water, and that night they camped on a sandbar and ate burnt hot dogs under more stars than Eli had known existed.",
+    "The second morning, the clouds came in low and gray. By noon, rain was hammering the river so hard that the surface looked like it was boiling. The current grew faster and browner, carrying branches past them. Eli's father shouted something over the noise, pointing toward the shore, but before they could reach it, they heard the roar ahead.",
+    "The Staircase.",
+    "There was no time to pull over. Eli's father yelled, \"Paddle hard, keep us straight!\" and Eli dug in with every muscle he had. The canoe tipped forward into the first drop, slammed into a wave that soaked them both, and somehow stayed upright. The second drop spun them sideways. A rock scraped along the hull with a sound like a scream. Then, as suddenly as it had begun, the water flattened out into a wide, churning pool.",
+    "Eli turned around just in time to see the second canoe flip.",
+    "June's yellow helmet bobbed to the surface first, then Uncle Ray's. Both were wearing life jackets, and both were being swept toward a fallen tree that stretched across the far side of the pool. Eli remembered what the guide had said: never let the current push you into a strainer, a tangle of branches that lets water through but traps everything else.",
+    "Eli and his father paddled toward them furiously. Eli held out his paddle, and June grabbed it. His father reached Uncle Ray a moment later. They hauled them both to the shallows just a few yards from the tree.",
+    "Later, sitting under a tarp by a crackling fire, June shivered in borrowed clothes and laughed shakily. \"Next year,\" she said, \"we're going to the beach.\"",
+    "Eli's father looked at the river, still roaring in the dark. \"Next year,\" he said, \"we're checking the weather twice.\""
+   ],
+   "questions": [
+    {
+     "id": "d006-s1-q1",
+     "type": "sequence",
+     "q": "Which event happened immediately after Eli and his father got through the Staircase?",
+     "choices": [
+      "They saw an eagle catch a fish.",
+      "June said they should go to the beach next year.",
+      "Eli turned and saw the second canoe flip.",
+      "They camped on a sandbar and ate hot dogs."
+     ],
+     "answer": 2,
+     "explanation": "Right after the water \"flattened out,\" Eli turned \"just in time to see the second canoe flip.\""
+    },
+    {
+     "id": "d006-s1-q2",
+     "type": "vocabulary_in_context",
+     "q": "Based on the story, what is a \"strainer\"?",
+     "choices": [
+      "a type of paddle used in fast water",
+      "a calm pool at the bottom of rapids",
+      "a waterproof bag for supplies",
+      "a tangle of branches that lets water through but traps people and objects"
+     ],
+     "answer": 3,
+     "explanation": "The story defines it as \"a tangle of branches that lets water through but traps everything else.\""
+    },
+    {
+     "id": "d006-s1-q3",
+     "type": "inference",
+     "q": "Why does Eli's father say they will be \"checking the weather twice\" next year?",
+     "choices": [
+      "He wants to go to the beach instead.",
+      "He realizes the storm made the trip far more dangerous than they planned for.",
+      "He thinks the guide gave them the wrong river.",
+      "He enjoyed paddling in the rain."
+     ],
+     "answer": 1,
+     "explanation": "The guide had warned them about weather, and the storm led to the dangerous rapids and capsize."
+    },
+    {
+     "id": "d006-s1-q4",
+     "type": "detail",
+     "q": "What protected June and Uncle Ray when their canoe flipped?",
+     "choices": [
+      "They were wearing life jackets.",
+      "They swam to shore on their own.",
+      "They were holding onto the fallen tree.",
+      "The water was only a few inches deep."
+     ],
+     "answer": 0,
+     "explanation": "The story says \"Both were wearing life jackets.\""
+    }
+   ]
+  },
+  {
+   "id": "d006-s2",
+   "title": "Houston, We've Had a Problem",
+   "genre": "nonfiction narrative",
+   "words": 371,
+   "text": [
+    "On April 13, 1970, nearly two hundred thousand miles from Earth, the crew of Apollo 13 heard a loud bang. Moments later, warning lights flashed across the control panel. Astronaut Jack Swigert radioed mission control with words that became famous: \"Houston, we've had a problem.\"",
+    "An oxygen tank in the service module had exploded. The blast damaged the spacecraft's main supply of oxygen, water, and electrical power. The planned moon landing was instantly canceled. The new mission was simpler and far more difficult: bring three astronauts home alive.",
+    "The crew, Jim Lovell, Fred Haise, and Jack Swigert, moved into the lunar module, the small craft that was supposed to carry two men to the moon's surface for a short visit. Now it would serve as a lifeboat for three men for four days. Engineers on the ground worked around the clock, testing every idea in simulators before sending instructions to the crew.",
+    "Problems arrived one after another. To save power, the astronauts shut down nearly every system, and the temperature inside dropped close to freezing. Water was rationed so tightly that the crew became dehydrated. Then a new danger appeared: carbon dioxide from the astronauts' breath was building up. The lunar module's air filters were round, but the spare filters from the main command module were square. They did not fit.",
+    "On the ground, engineers gathered every item the astronauts had on board, including plastic bags, cardboard, and duct tape, and spread them across a table. Working through the night, they designed a way to connect a square filter to the round opening. They then read the instructions to the crew step by step. The makeshift device worked, and the carbon dioxide levels fell.",
+    "On April 17, the damaged spacecraft reentered Earth's atmosphere. For several tense minutes, radio contact was lost, as was normal during reentry, but no one knew whether the heat shield had survived. Then the parachutes appeared, and the capsule splashed down safely in the Pacific Ocean.",
+    "NASA later called Apollo 13 a \"successful failure.\" The crew never reached the moon, but the mission demonstrated something just as important: when a team stays calm, shares knowledge, and refuses to give up, it can solve problems that seem impossible."
+   ],
+   "questions": [
+    {
+     "id": "d006-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of the passage?",
+     "choices": [
+      "Teamwork and problem solving brought the Apollo 13 crew home after a dangerous accident.",
+      "Duct tape is the most important tool in space travel.",
+      "Apollo 13 successfully landed on the moon in 1970.",
+      "The lunar module was designed to carry three astronauts for four days."
+     ],
+     "answer": 0,
+     "explanation": "The passage focuses on how the crew and engineers solved one problem after another to return safely."
+    },
+    {
+     "id": "d006-s2-q2",
+     "type": "cause_effect",
+     "q": "Why did the temperature inside the spacecraft drop close to freezing?",
+     "choices": [
+      "The heat shield was damaged in the explosion.",
+      "The spacecraft was flying too close to the moon.",
+      "The astronauts shut down most systems to save power.",
+      "A window cracked during reentry."
+     ],
+     "answer": 2,
+     "explanation": "\"To save power, the astronauts shut down nearly every system, and the temperature … dropped.\""
+    },
+    {
+     "id": "d006-s2-q3",
+     "type": "detail",
+     "q": "What problem did the engineers solve using plastic bags, cardboard, and duct tape?",
+     "choices": [
+      "fixing the radio during reentry",
+      "fitting square air filters into a round opening",
+      "repairing the exploded oxygen tank",
+      "opening the parachutes"
+     ],
+     "answer": 1,
+     "explanation": "The filters \"did not fit,\" so engineers designed a way to connect them."
+    },
+    {
+     "id": "d006-s2-q4",
+     "type": "author_purpose",
+     "q": "Why does the author quote NASA calling the mission a \"successful failure\"?",
+     "choices": [
+      "to suggest that the astronauts were not well trained",
+      "to prove that the moon landing was fake",
+      "to criticize NASA for wasting money",
+      "to show that the mission failed its goal but succeeded in something more important"
+     ],
+     "answer": 3,
+     "explanation": "The crew never landed, but the mission showed how teamwork could solve impossible problems."
+    }
+   ]
+  },
+  {
+   "id": "d006-s3",
+   "title": "The Garden Saboteur",
+   "genre": "mystery",
+   "words": 374,
+   "text": [
+    "The Hillcrest Middle School garden had been thriving for six weeks when the sabotage began. On Monday morning, three tomato plants were found snapped at the stem. On Wednesday, a row of lettuce had been pulled up and left to wilt on the path. On Friday, someone dug a hole in the strawberry bed and left it there like a message.",
+    "The Garden Club was furious. Mr. Tran, their advisor, talked about installing a camera. Several students suspected the eighth graders who had complained that the garden took over their basketball court. Someone even suggested a curse.",
+    "Amara, who had planted most of the strawberries herself, decided to investigate. She arrived at school early on Saturday, before anyone else, carrying a notebook and a thermos of hot chocolate. She sat on a bench at the edge of the garden and waited.",
+    "For a long time, nothing happened. The sun came up. A few cars passed. Amara was beginning to feel foolish when she noticed movement near the fence. A fat gray groundhog squeezed through a gap beneath the chain-link, waddled straight to the strawberry bed, and began digging with great enthusiasm.",
+    "Amara nearly laughed out loud. She sketched the groundhog in her notebook, along with the exact spot where it had entered.",
+    "On Monday, she presented her findings to the Garden Club. Some students were disappointed. A groundhog was much less exciting than a gang of jealous eighth graders. But Mr. Tran was impressed.",
+    "\"You know what this means,\" he said. \"We were about to accuse real people of something they didn't do.\"",
+    "The club got to work. They patched the gap under the fence with wire mesh buried a foot deep, because Amara read that groundhogs could dig under shallow barriers. They planted a border of marigolds, which some gardeners believe animals dislike. And at Amara's suggestion, they planted a small patch of clover outside the fence, far from the garden, as a kind of peace offering.",
+    "The sabotage stopped. Every so often, Amara spotted the groundhog sitting in its clover patch, chewing calmly, looking entirely satisfied with the arrangement.",
+    "The eighth graders, meanwhile, never found out how close they had come to being blamed. Amara decided that was probably for the best."
+   ],
+   "questions": [
+    {
+     "id": "d006-s3-q1",
+     "type": "open",
+     "q": "Mr. Tran says, \"We were about to accuse real people of something they didn't do.\" What lesson does this story teach about solving problems, and how does Amara show that lesson? Use details from the story.",
+     "guide": "A strong answer explains the lesson of gathering evidence before blaming others (or not jumping to conclusions), and cites Amara arriving early to watch, sketching the groundhog and the entry point, and presenting findings. It may also note that her solution was fair and creative (fence mesh, marigolds, clover \"peace offering\")."
+    }
+   ]
+  }
+ ]
+}

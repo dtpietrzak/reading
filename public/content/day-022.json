@@ -1,0 +1,181 @@
+{
+ "day": 22,
+ "stories": [
+  {
+   "id": "d022-s1",
+   "title": "The Wireless Room",
+   "genre": "history-based nonfiction",
+   "words": 407,
+   "text": [
+    "On the night of April 14, 1912, two young men sat in a small room near the top deck of the Titanic, wearing headphones and tapping out messages in Morse code. Jack Phillips was twenty-five, and Harold Bride was twenty-two. They were wireless operators, employees of the Marconi Company, and their job was to send and receive radio messages for the ship's passengers and crew.",
+    "Wireless radio was still new technology. Most of the messages the two men handled were not about navigation or safety. They were personal telegrams for wealthy passengers: greetings to friends, business instructions, and announcements of their arrival times. That evening, the operators had a huge backlog of these messages, because their equipment had broken down the day before and they had spent hours repairing it.",
+    "Throughout the day, other ships had sent warnings about icebergs in the area. Some were delivered to the bridge. Others were not. Shortly before eleven p.m., a nearby ship, the Californian, tried to warn the Titanic that it had stopped because it was surrounded by ice. Phillips, exhausted and overwhelmed with passenger messages, cut the message off and told the other operator to stop interrupting. The Californian's operator soon turned off his radio and went to bed.",
+    "About forty minutes later, the Titanic struck an iceberg.",
+    "Once the captain realized the ship was sinking, Phillips and Bride began sending distress calls. They used the traditional signal, CQD, and then the newer SOS. Their messages reached the Carpathia, about fifty-eight miles away, which turned toward the Titanic at full speed. But the Californian, much closer, never heard the calls, because no one was listening.",
+    "Phillips stayed at his post, sending messages until the power failed and water was flooding the deck. Bride survived by clinging to an overturned lifeboat. Phillips did not.",
+    "The Carpathia arrived about two hours after the Titanic sank and rescued roughly seven hundred survivors. More than fifteen hundred people died.",
+    "The disaster led to major changes in maritime law. Ships were required to keep their radios staffed twenty-four hours a day, to have enough lifeboats for everyone on board, and to treat distress calls as the highest priority. An international patrol was created to track icebergs in the North Atlantic.",
+    "The two young men in the wireless room had made mistakes, as tired people do. But they also showed great courage. And their story helped make the oceans safer for everyone who came after."
+   ],
+   "questions": [
+    {
+     "id": "d022-s1-q1",
+     "type": "cause_effect",
+     "q": "Why did the operators have a large backlog of messages that night?",
+     "choices": [
+      "Most passengers had just boarded the ship.",
+      "The captain had forbidden them to send messages.",
+      "Their equipment had broken down the day before.",
+      "The Californian kept sending them jokes."
+     ],
+     "answer": 2,
+     "explanation": "Their equipment broke and \"they had spent hours repairing it,\" creating a backlog."
+    },
+    {
+     "id": "d022-s1-q2",
+     "type": "inference",
+     "q": "Why does the author point out that the Californian \"never heard the calls, because no one was listening\"?",
+     "choices": [
+      "to show that SOS was not a real signal",
+      "to show that a ship closer than the Carpathia could have helped if its radio had been staffed",
+      "to explain that the Titanic's radio was too quiet",
+      "to prove that the Californian was the ship that sank"
+     ],
+     "answer": 1,
+     "explanation": "The nearby Californian's operator had gone to bed, which later led to rules requiring 24-hour radio watch."
+    },
+    {
+     "id": "d022-s1-q3",
+     "type": "detail",
+     "q": "Which change in maritime law resulted from the disaster?",
+     "choices": [
+      "Ships had to keep radios staffed twenty-four hours a day.",
+      "Passengers were no longer allowed to send telegrams.",
+      "Wireless radios were removed from all ships.",
+      "Ships were banned from the North Atlantic."
+     ],
+     "answer": 0,
+     "explanation": "The passage lists 24-hour radio staffing among the required changes."
+    },
+    {
+     "id": "d022-s1-q4",
+     "type": "author_purpose",
+     "q": "What is the author's view of Phillips and Bride in the final paragraph?",
+     "choices": [
+      "They were heroes who never made any errors.",
+      "They were not important to the Titanic's story.",
+      "They were completely to blame for the disaster.",
+      "They made mistakes but were also courageous, and their story led to safer seas."
+     ],
+     "answer": 3,
+     "explanation": "The author says they \"made mistakes, as tired people do\" but \"also showed great courage.\""
+    }
+   ]
+  },
+  {
+   "id": "d022-s2",
+   "title": "The House on Hollow Lane",
+   "genre": "humor",
+   "words": 413,
+   "text": [
+    "Every town has a haunted house, and in Millerton, it was the old Victorian at the end of Hollow Lane. It had sagging shutters, a tower with a broken window, and a front yard full of weeds as tall as a person. Kids dared each other to touch the gate. Nobody had ever gone inside.",
+    "So naturally, on Halloween night, my friends Rory and Deshawn and I decided to go inside.",
+    "We had a plan. We had flashlights. We had Rory's phone set to record, because if we saw a ghost, we wanted proof. Deshawn had brought a bag of salt, because he'd read that salt keeps spirits away. I had brought nothing but a deep sense of regret.",
+    "The gate squealed when we opened it. The porch steps groaned. The front door, to our horror, was unlocked, and it swung open with a long, slow creak that sounded exactly like every horror movie ever made.",
+    "Inside, it was dark and smelled like dust and something else, something warm and sweet. Rory whispered that ghosts don't smell like anything. Deshawn whispered that maybe these ones did.",
+    "Then we heard it: a low, rhythmic thumping from upstairs. Thump. Thump. Thump.",
+    "Deshawn threw the entire bag of salt into the air. It went everywhere, mostly on us.",
+    "The thumping stopped. Footsteps crossed the floor above us. A light flicked on at the top of the stairs, and a figure appeared, small and hunched, holding something long and pale in its hand.",
+    "We screamed. The figure screamed. Then the figure said, in an annoyed voice, \"Who on earth is throwing salt in my house?\"",
+    "It was a woman about seventy years old, wearing a bathrobe and fuzzy slippers and holding a rolling pin. Her name was Mrs. Greenleaf. She had bought the house two months earlier and had been too busy fixing the inside to deal with the yard. The thumping was her rolling out pie dough on an old wooden table. The warm, sweet smell was apple pie.",
+    "We apologized about forty times. Mrs. Greenleaf, once she stopped being startled, thought the whole thing was hilarious. She made us sweep up the salt, and then she gave us each a slice of pie.",
+    "We go back every Saturday now to help with the yard. The weeds are gone. The shutters are fixed. Rory's video got two hundred views, mostly of the salt.",
+    "The house is still the best on Hollow Lane. It just isn't haunted."
+   ],
+   "questions": [
+    {
+     "id": "d022-s2-q1",
+     "type": "sequence",
+     "q": "What did Deshawn do right after the boys heard the thumping?",
+     "choices": [
+      "He started recording a video.",
+      "He called Mrs. Greenleaf on the phone.",
+      "He threw the bag of salt into the air.",
+      "He ran out the front door."
+     ],
+     "answer": 2,
+     "explanation": "When they heard the thumping, \"Deshawn threw the entire bag of salt into the air.\""
+    },
+    {
+     "id": "d022-s2-q2",
+     "type": "detail",
+     "q": "What was causing the thumping sound?",
+     "choices": [
+      "A loose shutter banging in the wind.",
+      "A ghost walking upstairs.",
+      "Rory's phone falling on the floor.",
+      "Mrs. Greenleaf rolling out pie dough."
+     ],
+     "answer": 3,
+     "explanation": "\"The thumping was her rolling out pie dough on an old wooden table.\""
+    },
+    {
+     "id": "d022-s2-q3",
+     "type": "author_purpose",
+     "q": "Why does the author describe the door opening with \"a long, slow creak that sounded exactly like every horror movie ever made\"?",
+     "choices": [
+      "to prove the house really was haunted",
+      "to build suspense while also poking fun at horror clichés",
+      "to explain that the house is a movie set",
+      "to show that the door needed oil"
+     ],
+     "answer": 1,
+     "explanation": "The comparison builds tension in a playful, self-aware way that fits the humor."
+    },
+    {
+     "id": "d022-s2-q4",
+     "type": "inference",
+     "q": "Why do the boys keep going back to Mrs. Greenleaf's house?",
+     "choices": [
+      "They feel bad about scaring her and have become friends while helping her.",
+      "They are paid a lot of money.",
+      "Their parents force them to go.",
+      "They are still looking for ghosts."
+     ],
+     "answer": 0,
+     "explanation": "They help with the yard every Saturday after she forgave them and shared pie."
+    }
+   ]
+  },
+  {
+   "id": "d022-s3",
+   "title": "The Compass",
+   "genre": "mystery",
+   "words": 395,
+   "text": [
+    "On the third day of Camp Tamarack's wilderness week, the brass compass disappeared.",
+    "It belonged to the camp director, Mr. Okonkwo, who had carried it on every hike for thirty years. It was old and heavy, with a scratched glass face and initials engraved on the back: J.O. He used it every morning to teach the campers orienteering, and he kept it in a leather case on a hook inside the dining hall.",
+    "At breakfast, the hook was empty.",
+    "Mr. Okonkwo didn't make a big announcement. He just said quietly that if anyone had borrowed it, they could return it with no questions asked. But the whole camp buzzed with rumors. Some campers blamed the raccoons that raided the trash cans. Others whispered about a boy named Felix, who was new and kept to himself and had been seen near the dining hall late at night.",
+    "Hana, who shared a cabin with Felix's sister, didn't believe it. She'd talked to Felix a few times. He was quiet, but he was kind. He'd helped her untangle her fishing line without being asked.",
+    "So she started paying attention.",
+    "She noticed that the leather case was gone too, which meant whoever took it wanted to protect the compass, not just grab it. She noticed that Felix was always up early, before the other campers. And she noticed, on the fourth morning, that Felix wasn't in the dining hall at breakfast.",
+    "She found him at the edge of the woods, sitting on a log beside the trail map. He had the compass in his hands.",
+    "\"I was going to put it back,\" he said immediately, his face red. \"I swear.\"",
+    "\"Why did you take it?\"",
+    "Felix looked at the ground. \"Everyone else already knows how to use one. I'm always last on the orienteering course. I didn't want to ask Mr. Okonkwo to explain again in front of everybody. So I've been practicing in the mornings. I figured I'd return it when I got good.\"",
+    "Hana sat down beside him. \"You know he would have just taught you, right?\"",
+    "They went to Mr. Okonkwo together. Felix handed back the compass and apologized. Mr. Okonkwo listened carefully. Then, instead of putting the compass back on its hook, he pressed it into Felix's hands.",
+    "\"Tomorrow morning, six a.m.,\" he said. \"I'll teach you myself. Then you can teach the next group.\""
+   ],
+   "questions": [
+    {
+     "id": "d022-s3-q1",
+     "type": "open",
+     "q": "Felix took the compass because he didn't want to ask for help \"in front of everybody.\" Why do you think asking for help was so hard for him, and what does the story suggest about asking for help? Use details from the story.",
+     "guide": "A strong answer notes that Felix was new, quiet, and always last on the orienteering course, so he felt embarrassed and wanted to avoid looking behind in front of others. The story suggests that asking for help is better than hiding a struggle: Hana points out Mr. Okonkwo \"would have just taught you,\" and the director responds with kindness, offering private lessons and trusting Felix to teach others. It may also mention that rumors unfairly blamed Felix."
+    }
+   ]
+  }
+ ]
+}

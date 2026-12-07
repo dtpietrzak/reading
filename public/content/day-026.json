@@ -1,0 +1,178 @@
+{
+ "day": 26,
+ "stories": [
+  {
+   "id": "d026-s1",
+   "title": "When the Wolves Came Back",
+   "genre": "nonfiction",
+   "words": 384,
+   "text": [
+    "By the 1920s, gray wolves had been completely wiped out of Yellowstone National Park. For decades, the government had encouraged hunters to kill them, because wolves were seen as dangerous predators that threatened livestock. The last known Yellowstone wolves were shot in 1926. For nearly seventy years, the park had none.",
+    "Without wolves, the park changed in ways that few people expected. Elk, the wolves' main prey, multiplied rapidly. With no predators to fear, they spent long hours grazing in open river valleys, eating young willow and aspen trees down to stubs. As the trees disappeared, so did many of the animals that depended on them. Songbirds lost nesting places. Beavers, which need willows for food and building material, nearly vanished from parts of the park. Riverbanks, no longer held together by tree roots, began to erode.",
+    "In 1995, after years of debate, biologists released fourteen gray wolves from Canada into Yellowstone. The next year, seventeen more followed. Many ranchers opposed the plan, worried that wolves would attack their cattle and sheep. Supporters argued that wolves were a natural part of the ecosystem and that the park was incomplete without them.",
+    "The wolves adapted quickly, forming packs and hunting elk. Scientists began to observe changes that rippled through the entire ecosystem. Elk numbers declined, and the elk that remained changed their behavior. They avoided open valleys where wolves could easily catch them and moved around more. In some of those areas, willows and aspens began to grow back.",
+    "Many researchers have described what happened next as a \"trophic cascade,\" a chain reaction in which changes at the top of the food chain affect everything below. As some trees recovered, beavers returned, building dams that created ponds and wetlands. Those wetlands provided homes for fish, frogs, and birds. Wolves also left behind carcasses that fed scavengers like ravens, eagles, and bears.",
+    "Not everyone agrees on how much credit the wolves deserve. Some scientists point out that other factors, such as drought, hunting by humans, and growing populations of bears, also reduced elk numbers. Ecosystems are complicated, and rarely does a single cause explain everything.",
+    "Still, the return of the wolves taught an important lesson: every species plays a role, and removing even one can affect an entire landscape in ways that are hard to predict."
+   ],
+   "questions": [
+    {
+     "id": "d026-s1-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of this passage?",
+     "choices": [
+      "Bringing wolves back to Yellowstone caused changes throughout the ecosystem.",
+      "Elk populations have never changed in Yellowstone.",
+      "Wolves are dangerous animals that should be removed from parks.",
+      "Beavers are the most important animals in Yellowstone."
+     ],
+     "answer": 0,
+     "explanation": "The passage explains how wolves' absence and return affected many other species."
+    },
+    {
+     "id": "d026-s1-q2",
+     "type": "vocabulary_in_context",
+     "q": "Scientists call the chain reaction a \"trophic cascade.\" Based on the passage, what is a trophic cascade?",
+     "choices": [
+      "a disease that spreads among wolves",
+      "a waterfall created by beaver dams",
+      "a method for counting elk",
+      "a series of effects that spreads from the top of the food chain downward"
+     ],
+     "answer": 3,
+     "explanation": "The passage defines it as \"a chain reaction in which changes at the top of the food chain affect everything below.\""
+    },
+    {
+     "id": "d026-s1-q3",
+     "type": "cause_effect",
+     "q": "What happened to the willows and aspens when wolves were absent?",
+     "choices": [
+      "Beavers cut them all down.",
+      "Elk ate them down to stubs.",
+      "Wolves dug up their roots.",
+      "They grew taller than ever."
+     ],
+     "answer": 1,
+     "explanation": "Without predators, elk grazed in valleys, \"eating young willow and aspen trees down to stubs.\""
+    },
+    {
+     "id": "d026-s1-q4",
+     "type": "author_purpose",
+     "q": "Why does the author include the paragraph about scientists who disagree?",
+     "choices": [
+      "to prove that wolves had no effect on the park",
+      "to argue that ranchers were right all along",
+      "to show that the full story is complex and other factors also played a role",
+      "to explain how wolves hunt elk"
+     ],
+     "answer": 2,
+     "explanation": "The author notes that \"rarely does a single cause explain everything.\""
+    }
+   ]
+  },
+  {
+   "id": "d026-s2",
+   "title": "Static at Midnight",
+   "genre": "mystery",
+   "words": 414,
+   "text": [
+    "Owen's grandfather had been a ham radio operator for fifty years, and when he moved into an assisted living home, he gave Owen his old radio set: a heavy metal box covered in dials, a microphone on a coiled cord, and a tall antenna that Owen's dad grudgingly helped mount on the garage roof.",
+    "Most nights, Owen listened to truck drivers chatting on the highway and amateur operators trading weather reports from three states away. But one night in October, just after midnight, he heard something different.",
+    "It was a series of beeps, faint and crackling, on a frequency where he usually heard nothing. They came in short bursts, every fifteen minutes, exactly on the quarter hour. Then, at 4 a.m., they stopped.",
+    "The next night, they returned at midnight and stopped at 4 a.m. again.",
+    "Owen's imagination ran wild. A secret government transmission? A ship in trouble? His friend Priya was sure it was aliens. But Owen remembered something his grandfather always said: \"Before you guess, measure.\"",
+    "So he measured. He wrote down the exact times of every burst. He noticed that the signal grew stronger when he turned the antenna toward the north, and weaker when he turned it south. He looked at a map. North of town, there was nothing but farmland, a state forest, and the county weather station on Miller Hill.",
+    "He also noticed that the beeps were not random. Each burst had the same pattern at the start, followed by a different group of beeps. When he compared his notes with the weather reports in the newspaper, he found that the changing part seemed to match the overnight temperatures: more beeps on colder nights.",
+    "On Saturday, he biked to the weather station. A technician named Mr. Ruiz was there replacing a sensor. When Owen explained what he had heard, Mr. Ruiz laughed.",
+    "\"That's our old backup transmitter,\" he said. \"It sends temperature readings to the main office in code. It's only supposed to run if the internet goes down. Our internet has been cutting out every night after midnight because of a broken router. I didn't realize anyone could hear it.\"",
+    "Mr. Ruiz fixed the router that afternoon. The midnight beeps stopped for good.",
+    "When Owen visited his grandfather and told him the whole story, the old man grinned. \"You measured first,\" he said.",
+    "\"I measured first,\" Owen agreed. Priya, who had come along, still insisted that it would have been more fun if it had been aliens."
+   ],
+   "questions": [
+    {
+     "id": "d026-s2-q1",
+     "type": "detail",
+     "q": "What advice from his grandfather guided Owen's investigation?",
+     "choices": [
+      "\"Before you guess, measure.\"",
+      "\"Ask an adult to solve it for you.\"",
+      "\"Always trust your first idea.\"",
+      "\"Turn off the radio after midnight.\""
+     ],
+     "answer": 0,
+     "explanation": "Owen remembered his grandfather's saying, \"Before you guess, measure.\""
+    },
+    {
+     "id": "d026-s2-q2",
+     "type": "inference",
+     "q": "Why did turning the antenna toward the north help Owen?",
+     "choices": [
+      "It fixed the broken router.",
+      "It made the radio louder for every station.",
+      "A stronger signal in that direction showed where the transmitter was located.",
+      "It blocked signals from aliens."
+     ],
+     "answer": 2,
+     "explanation": "The signal was strongest to the north, which pointed him toward the weather station."
+    },
+    {
+     "id": "d026-s2-q3",
+     "type": "cause_effect",
+     "q": "Why did the backup transmitter turn on every night after midnight?",
+     "choices": [
+      "Mr. Ruiz turned it on to test it.",
+      "The temperature dropped below freezing.",
+      "Owen's radio accidentally activated it.",
+      "The station's internet kept cutting out because of a broken router."
+     ],
+     "answer": 3,
+     "explanation": "It ran only when the internet went down, which happened nightly due to a broken router."
+    },
+    {
+     "id": "d026-s2-q4",
+     "type": "character",
+     "q": "How is Owen different from Priya in the way he approaches the mystery?",
+     "choices": [
+      "He is not interested, while she is fascinated.",
+      "He gathers evidence, while she jumps to an exciting conclusion.",
+      "He believes it is aliens, while she wants to measure.",
+      "He gives up quickly, while she keeps investigating."
+     ],
+     "answer": 1,
+     "explanation": "Priya was \"sure it was aliens,\" while Owen recorded times, directions, and patterns."
+    }
+   ]
+  },
+  {
+   "id": "d026-s3",
+   "title": "The Moving Truck",
+   "genre": "realistic fiction",
+   "words": 409,
+   "text": [
+    "Elena and Jasmine had been best friends since kindergarten, when Jasmine shared her crayons and Elena shared her opinion that green was the best color. They had lived three houses apart on Birch Street for nine years. They had built a tree fort, survived chicken pox together, and invented a secret handshake so complicated that it took forty seconds to complete.",
+    "Then Jasmine's mother got a new job in Denver.",
+    "Jasmine told Elena on a Tuesday in April, sitting on the steps of the tree fort. Elena didn't say anything for a long time. Then she said, \"Denver is twelve hundred miles away,\" because she had looked it up once for a geography project, and because she couldn't think of anything else to say.",
+    "For the next two months, Elena was angry, and she didn't fully understand why. She wasn't angry at Jasmine, exactly. She wasn't angry at Jasmine's mom. But she stopped answering Jasmine's texts quickly. She found excuses not to walk to school together. When Jasmine asked if she wanted to help pack, Elena said she was busy.",
+    "\"You're pulling away,\" her mother said gently one evening. \"Sometimes people do that when something's going to hurt. It feels easier to let go first.\"",
+    "Elena didn't answer, but she thought about it all night.",
+    "The next morning, she knocked on Jasmine's door. Jasmine's room was half empty, full of cardboard boxes. Elena stood in the doorway awkwardly.",
+    "\"I'm sorry,\" she said. \"I've been weird.\"",
+    "Jasmine looked at her. \"I know,\" she said. \"I thought you were already done being my friend.\"",
+    "\"I'm not,\" Elena said, and her voice cracked. \"I'm just really sad.\"",
+    "They spent the rest of the week together. They took photos of every place that mattered: the tree fort, the creek, the corner store where they bought sour candy. They made a list of things to do over video calls, like watching the same movie at the same time and doing homework together. Elena gave Jasmine a green crayon in a small box, and Jasmine laughed and cried at the same time.",
+    "On moving day, the truck pulled away from Birch Street at 9 a.m. Elena stood at the end of the driveway and waved until it turned the corner.",
+    "That night, her phone buzzed. It was a video from Jasmine, sitting in a motel room in Nebraska, doing the secret handshake with an invisible partner. All forty seconds of it.",
+    "Elena did it back."
+   ],
+   "questions": [
+    {
+     "id": "d026-s3-q1",
+     "type": "open",
+     "q": "Elena's mother says that people sometimes pull away \"when something's going to hurt.\" Why does Elena pull away from Jasmine, and how does she change her approach? What does this story suggest about saying goodbye? Use details from the story.",
+     "guide": "A strong answer explains that Elena avoided Jasmine (slow texts, excuses about walking and packing) to protect herself from the pain of losing her, then recognized this, apologized, and admitted she was sad. They spent the last week together, took photos, planned video calls, and kept their handshake. The story suggests it is better to face sadness honestly and cherish time together than to push someone away."
+    }
+   ]
+  }
+ ]
+}

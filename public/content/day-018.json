@@ -1,0 +1,173 @@
+{
+ "day": 18,
+ "stories": [
+  {
+   "id": "d018-s1",
+   "title": "The Mountain and the Railroad",
+   "genre": "historical fiction",
+   "words": 410,
+   "text": [
+    "The Sierra Nevada, 1866",
+    "Wong Ah Sing had never seen snow before he came to California. Now he had seen more than enough for a lifetime. It fell in drifts taller than a house, burying the work camps and the tracks they had laid. Some days, the men dug tunnels through the snow just to get from their cabins to the cliffs where they worked.",
+    "He was sixteen and one of more than ten thousand Chinese workers building the western section of the Transcontinental Railroad for the Central Pacific company. The goal was to connect the railroads of the East with California, so that a journey across the country that once took months could be made in a week. But between California and the rest of the nation stood the Sierra Nevada, a wall of granite mountains.",
+    "The Chinese crews did the most dangerous work. They blasted tunnels through solid rock using hand drills, hammers, and black powder. Some were lowered over cliff edges in baskets to drill holes for explosives, then pulled up quickly before the blast. Progress through the hardest granite was sometimes only a foot a day.",
+    "They were paid less than white workers and had to buy their own food, while white workers were given meals. But the Chinese crews organized themselves carefully. They hired their own cooks, who prepared rice, dried fish, vegetables, and tea made with boiled water. Because they drank boiled tea instead of water from streams, they suffered less from the illnesses that sickened other crews.",
+    "In the summer of 1867, the Chinese workers went on strike, demanding equal pay and shorter hours in the tunnels. The company responded by cutting off their food supply. After about a week, the strike ended without the workers' demands being met. But Ah Sing remembered how thousands of men had stood together, calmly and without violence, and he was proud of it.",
+    "On May 10, 1869, the eastern and western railroads finally met at Promontory Summit, Utah, and a golden spike was driven to celebrate. Speeches were given, and photographs were taken. The Chinese workers who had blasted through the mountains were almost entirely left out of the famous pictures.",
+    "Ah Sing was not in any photograph. But years later, riding the train he had helped build, he pressed his hand against the window as it passed through a tunnel in the Sierra. He knew exactly how much every foot of that darkness had cost."
+   ],
+   "questions": [
+    {
+     "id": "d018-s1-q1",
+     "type": "detail",
+     "q": "How did the Chinese crews avoid some of the illnesses that affected other crews?",
+     "choices": [
+      "They refused to work in the winter.",
+      "They lived in cabins far from the mountains.",
+      "They drank tea made with boiled water.",
+      "They received medicine from the company."
+     ],
+     "answer": 2,
+     "explanation": "\"Because they drank boiled tea instead of water from streams, they suffered less.\""
+    },
+    {
+     "id": "d018-s1-q2",
+     "type": "cause_effect",
+     "q": "What happened as a result of the 1867 strike?",
+     "choices": [
+      "The company cut off the workers' food, and the strike ended without their demands met.",
+      "The railroad construction was canceled.",
+      "The workers received equal pay immediately.",
+      "The workers were invited into the golden spike photograph."
+     ],
+     "answer": 0,
+     "explanation": "The company \"responded by cutting off their food supply,\" and the demands were not met."
+    },
+    {
+     "id": "d018-s1-q3",
+     "type": "author_purpose",
+     "q": "Why does the author mention that the Chinese workers were left out of the famous photographs?",
+     "choices": [
+      "to explain that photography was not yet invented",
+      "to describe how the golden spike was made",
+      "to suggest that the workers had already gone home",
+      "to show that their huge contribution was not properly recognized"
+     ],
+     "answer": 3,
+     "explanation": "The workers did the most dangerous work but were \"almost entirely left out\" of the celebration."
+    },
+    {
+     "id": "d018-s1-q4",
+     "type": "inference",
+     "q": "What does the final sentence suggest about Ah Sing's feelings?",
+     "choices": [
+      "He thinks the tunnels were easy to build.",
+      "He remembers the hardship and sacrifice that building the railroad required.",
+      "He is afraid of riding trains.",
+      "He has forgotten his time working on the railroad."
+     ],
+     "answer": 1,
+     "explanation": "He knows \"how much every foot of that darkness had cost,\" showing deep memory of the struggle."
+    }
+   ]
+  },
+  {
+   "id": "d018-s2",
+   "title": "Lost in Translation",
+   "genre": "science fiction",
+   "words": 389,
+   "text": [
+    "The LinguaBud earpiece was supposed to make Aiden's exchange trip to Japan easy. It was a small white device that translated any language into your ear instantly and, through a tiny speaker, translated your replies back. Aiden had not studied a single word of Japanese. He didn't think he needed to.",
+    "On his first night with his host family, the Tanakas, he discovered the problem: LinguaBud was very literal.",
+    "When Mrs. Tanaka greeted him at dinner, the device whispered in his ear, \"Please treat me well.\" Confused, Aiden replied, \"Um, I promise I'll treat you well,\" which the device translated perfectly, and which made the Tanakas' daughter, Yui, burst into giggles.",
+    "It got worse. When Mr. Tanaka said a common phrase before eating, LinguaBud translated it as \"I humbly receive.\" Aiden, thinking he was supposed to answer, said, \"You're welcome.\" When Yui's little brother called him something LinguaBud translated as \"tall foreign person,\" Aiden thought he'd been insulted, until Yui explained, through the device, that her brother simply meant it as a description.",
+    "By the end of the first week, Aiden realized that LinguaBud could translate words, but not meaning. It didn't know which phrases were polite rituals, which were jokes, and which were just ordinary things people said. It didn't understand tone, or the way Mrs. Tanaka's voice softened when she asked if he was eating enough.",
+    "So Aiden made a deal with Yui. Every evening after dinner, he would turn off the earpiece for thirty minutes, and she would teach him real Japanese: not just the words, but when to use them and what they meant. In exchange, he would help her practice English.",
+    "It was hard. He mixed up words constantly. He bowed at the wrong moments. Once, he accidentally told Mr. Tanaka that his shoes were delicious. But slowly, he began to understand. He learned that \"itadakimasu,\" the phrase before meals, was a way of giving thanks for the food. He learned that the greeting he had misunderstood was a polite way of saying \"I hope we'll have a good relationship.\"",
+    "On his last night, Aiden left the earpiece in his suitcase. At dinner, he put his hands together and said, \"Itadakimasu,\" carefully and correctly.",
+    "Mrs. Tanaka's eyes filled with tears. Mr. Tanaka nodded slowly. And Yui, for once, didn't laugh at him at all."
+   ],
+   "questions": [
+    {
+     "id": "d018-s2-q1",
+     "type": "main_idea",
+     "q": "What is the story mostly about?",
+     "choices": [
+      "A family moves from Japan to America.",
+      "A device helps a boy win a language contest.",
+      "A boy learns that understanding a culture takes more than translating words.",
+      "A boy breaks his translation device on purpose."
+     ],
+     "answer": 2,
+     "explanation": "Aiden discovers LinguaBud \"could translate words, but not meaning,\" so he learns from Yui."
+    },
+    {
+     "id": "d018-s2-q2",
+     "type": "detail",
+     "q": "What did Aiden do in exchange for Yui's Japanese lessons?",
+     "choices": [
+      "He cooked dinner for the family.",
+      "He gave her the LinguaBud.",
+      "He taught her brother to play basketball.",
+      "He helped her practice English."
+     ],
+     "answer": 3,
+     "explanation": "\"In exchange, he would help her practice English.\""
+    },
+    {
+     "id": "d018-s2-q3",
+     "type": "inference",
+     "q": "Why do Mrs. Tanaka's eyes fill with tears on the last night?",
+     "choices": [
+      "She thinks he made another embarrassing mistake.",
+      "She is moved that Aiden made the effort to speak Japanese himself.",
+      "She is upset that he is leaving the earpiece behind.",
+      "She is allergic to the food."
+     ],
+     "answer": 1,
+     "explanation": "Aiden speaks the phrase \"carefully and correctly\" without the device, showing respect for their culture."
+    },
+    {
+     "id": "d018-s2-q4",
+     "type": "vocabulary_in_context",
+     "q": "LinguaBud was \"very literal.\" What does \"literal\" mean in this story?",
+     "choices": [
+      "using the exact, word-for-word meaning without considering context",
+      "extremely loud and hard to hear",
+      "able to read books aloud",
+      "slow and unreliable"
+     ],
+     "answer": 0,
+     "explanation": "The device translated each word exactly, missing the real meaning of polite phrases."
+    }
+   ]
+  },
+  {
+   "id": "d018-s3",
+   "title": "The Whistle",
+   "genre": "realistic fiction",
+   "words": 409,
+   "text": [
+    "Ben became a youth soccer referee because it paid twenty dollars a game and he wanted a new phone. He was fourteen, he knew the rules better than most of his friends, and he figured that refereeing a bunch of eight-year-olds would be the easiest money he'd ever make.",
+    "He was wrong.",
+    "His first game was between the Blue Dolphins and the Green Hornets, and within five minutes, a Hornets parent was shouting at him from the sideline. \"That was a handball! Are you blind, ref?\" Ben hadn't seen a handball. He wasn't sure there had been one. But the man kept yelling, and soon other parents joined in. Every call Ben made, half the sideline groaned.",
+    "By halftime, his hands were shaking. He stood by the goalpost, sipping water, and seriously considered walking off the field and going home.",
+    "A Dolphins player, a small girl with a missing front tooth, wandered over. \"Are you okay?\" she asked. \"You look sad.\"",
+    "\"I'm fine,\" Ben lied.",
+    "\"My dad says referees are the bravest people at the game,\" she said. \"Because everybody yells at them, and they still have to be fair.\" Then she ran back to her team.",
+    "Ben thought about that during the second half. He realized he'd been making calls based on who was yelling loudest, trying to keep the angry parents happy. That wasn't fair to either team. So he stopped listening to the sideline. He watched the ball, the players, and the rules. When he wasn't sure, he said so and gave the benefit of the doubt evenly. When the Hornets father shouted, Ben calmly walked over and said, \"Sir, I need you to let me do my job, or I'll have to ask you to leave the field.\" The man was so surprised that he sat down.",
+    "The game ended in a tie. Nobody was completely happy, which Ben later learned was usually a sign that a referee had done fine.",
+    "That evening, he almost quit. He had the email to the league director typed out. Then he thought about the girl with the missing tooth, deleted the email, and signed up for two more games the next weekend.",
+    "He did eventually buy the phone. But he kept refereeing long after he'd paid for it, partly for the money, and partly because he had discovered that being fair when people are yelling at you is a skill, and he wanted to get better at it."
+   ],
+   "questions": [
+    {
+     "id": "d018-s3-q1",
+     "type": "open",
+     "q": "The girl tells Ben that referees are \"the bravest people at the game.\" How does Ben show bravery in the second half, and why does he keep refereeing? Use details from the story.",
+     "guide": "A strong answer explains that Ben stops making calls to please loud parents, focuses on the ball and rules, gives the benefit of the doubt evenly, and calmly confronts the shouting father. He keeps refereeing because the girl's words inspired him, and he realized being fair under pressure is a skill worth building, not just a way to earn money."
+    }
+   ]
+  }
+ ]
+}

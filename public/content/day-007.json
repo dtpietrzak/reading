@@ -1,0 +1,172 @@
+{
+ "day": 7,
+ "stories": [
+  {
+   "id": "d007-s1",
+   "title": "The Morning the Mountain Woke",
+   "genre": "historical fiction",
+   "words": 382,
+   "text": [
+    "Pompeii, A.D. 79",
+    "Lucius was twelve years old, and he had spent every day of his life in the shadow of the mountain. Everyone in Pompeii knew Vesuvius. Its slopes were covered with vineyards that produced the best wine in Campania, and its green sides looked as peaceful as a sleeping animal. Nobody thought of it as dangerous. Nobody even had a word for what it was about to become.",
+    "That August morning, Lucius was helping his father at the bakery, sliding round loaves into the stone oven, when the ground shook. Small earthquakes were common, and his father barely looked up. But a little after noon, there was a sound like the sky itself cracking open.",
+    "Lucius ran into the street. Above the mountain, an enormous column of smoke and ash was rising, higher than anything he had ever seen, spreading at the top like the branches of a pine tree. People stood frozen, staring up. Then the first stones began to fall.",
+    "They were light, gray stones full of holes, like dried sponges. They rattled on rooftops and bounced off the streets. Within an hour they were falling so thickly that the daylight dimmed to a strange, dirty twilight.",
+    "\"Inside!\" his father shouted. The family crowded into the back room of the bakery. Lucius's little sister clung to their mother. Outside, the stones kept falling, piling up in the street, crushing a cart, burying the steps.",
+    "By evening, his father made a decision. \"The roof will not hold,\" he said. \"We go to the sea.\"",
+    "They tied pillows to their heads to protect themselves from the falling stones and joined the crowds stumbling through the darkness toward the harbor. Lucius held his sister's hand so tightly that his fingers ached. Behind them, the mountain roared and glowed red.",
+    "At the shore, a fisherman with a small boat agreed to take them across the bay in exchange for every coin his father had. As they rowed away, Lucius looked back. The city where he had been born was disappearing under a gray blanket.",
+    "Pompeii would remain buried for more than sixteen hundred years. Many who stayed behind did not survive. But the family who left the bakery that evening lived to tell their children about the day the sleeping mountain woke."
+   ],
+   "questions": [
+    {
+     "id": "d007-s1-q1",
+     "type": "detail",
+     "q": "Why didn't people in Pompeii think Vesuvius was dangerous?",
+     "choices": [
+      "Scientists had promised it would never erupt.",
+      "It had erupted only a few years earlier.",
+      "It was very far away from the city.",
+      "It looked peaceful, with green slopes covered in vineyards."
+     ],
+     "answer": 3,
+     "explanation": "The mountain looked \"as peaceful as a sleeping animal,\" with vineyards on its slopes."
+    },
+    {
+     "id": "d007-s1-q2",
+     "type": "vocabulary_in_context",
+     "q": "The falling ash turned the daylight into \"a strange, dirty twilight.\" What does \"twilight\" mean?",
+     "choices": [
+      "the dim light between day and night",
+      "a bright flash of lightning",
+      "the hottest part of the day",
+      "a cloud of smoke from an oven"
+     ],
+     "answer": 0,
+     "explanation": "Twilight is dim light, like dusk; the ash made midday look dark."
+    },
+    {
+     "id": "d007-s1-q3",
+     "type": "cause_effect",
+     "q": "Why did Lucius's father decide the family should leave the bakery?",
+     "choices": [
+      "A soldier ordered everyone to leave the city.",
+      "He feared the roof would collapse under the falling stones.",
+      "The bakery oven had caught fire.",
+      "He wanted to sell bread at the harbor."
+     ],
+     "answer": 1,
+     "explanation": "He said, \"The roof will not hold,\" as the stones piled up."
+    },
+    {
+     "id": "d007-s1-q4",
+     "type": "author_purpose",
+     "q": "Why does the author compare the column of smoke to the branches of a pine tree?",
+     "choices": [
+      "to explain where the stones came from",
+      "to show that the family lived near a forest",
+      "to help readers picture the shape of the eruption cloud",
+      "to suggest that the eruption was beautiful and harmless"
+     ],
+     "answer": 2,
+     "explanation": "The comparison creates a clear visual image of the cloud spreading at the top."
+    }
+   ]
+  },
+  {
+   "id": "d007-s2",
+   "title": "How Your Phone Knows Where You Are",
+   "genre": "nonfiction",
+   "words": 364,
+   "text": [
+    "When you open a map app on your phone, a small blue dot appears, showing your location within a few feet. It feels almost magical, but the technology behind it depends on a network of satellites orbiting about twelve thousand miles above Earth, and on an idea about time.",
+    "The Global Positioning System, or GPS, was developed by the United States military and became fully available for public use in the 1990s. It uses a group of around thirty satellites, arranged so that at almost any spot on Earth, at least four are in view at once.",
+    "Each satellite constantly broadcasts a simple message: its position and the exact time the message was sent. Your phone does not send anything back. It simply listens. Because radio signals travel at the speed of light, your phone can calculate how far away each satellite is by measuring how long its signal took to arrive. A signal that took slightly longer came from a satellite slightly farther away.",
+    "Knowing your distance from one satellite is not enough. It only tells you that you are somewhere on a giant imaginary sphere around it. But with distances from three satellites, those spheres overlap at just one point on Earth's surface. A fourth satellite helps correct for small errors in your phone's clock. This method of finding a location from distances is called trilateration.",
+    "Timing is everything. Light travels about one foot in a billionth of a second, so a clock error of just one millionth of a second could put your blue dot a thousand feet away. That is why every GPS satellite carries extremely precise atomic clocks. Engineers even have to account for Albert Einstein's theory of relativity, because clocks moving fast in weaker gravity tick at a slightly different rate than clocks on the ground. Without these corrections, GPS positions would drift by miles each day.",
+    "Today, GPS does far more than help drivers find restaurants. Farmers use it to plant straight rows, scientists use it to track earthquakes, and banks use its precise time signals to record transactions. All of it depends on satellites quietly broadcasting the time, and on devices that know how to listen."
+   ],
+   "questions": [
+    {
+     "id": "d007-s2-q1",
+     "type": "main_idea",
+     "q": "What is the passage mainly about?",
+     "choices": [
+      "how to use a map app to find restaurants",
+      "the life of Albert Einstein",
+      "why the military should control all satellites",
+      "how GPS uses satellites and precise timing to find locations"
+     ],
+     "answer": 3,
+     "explanation": "The passage explains how satellites, signal timing, and trilateration determine your position."
+    },
+    {
+     "id": "d007-s2-q2",
+     "type": "detail",
+     "q": "How does your phone figure out how far away a satellite is?",
+     "choices": [
+      "by measuring the brightness of the satellite",
+      "by measuring how long the satellite's signal took to arrive",
+      "by asking nearby cell towers",
+      "by sending a signal and waiting for a reply"
+     ],
+     "answer": 1,
+     "explanation": "\"Your phone … can calculate how far away each satellite is by measuring how long its signal took to arrive.\""
+    },
+    {
+     "id": "d007-s2-q3",
+     "type": "inference",
+     "q": "Why does the author mention that light travels about one foot in a billionth of a second?",
+     "choices": [
+      "to show why tiny clock errors cause large location errors",
+      "to explain why satellites are so far away",
+      "to show that phones are faster than satellites",
+      "to prove that radio signals are slower than light"
+     ],
+     "answer": 0,
+     "explanation": "Because light moves so fast, very small timing mistakes mean big distance mistakes."
+    },
+    {
+     "id": "d007-s2-q4",
+     "type": "sequence",
+     "q": "According to the passage, what must happen before your phone can determine a single location point?",
+     "choices": [
+      "It must download a new map.",
+      "It must reset its atomic clock.",
+      "It must know its distances from at least three satellites.",
+      "It must send its location to the satellites."
+     ],
+     "answer": 2,
+     "explanation": "With distances from three satellites, the spheres overlap at one point."
+    }
+   ]
+  },
+  {
+   "id": "d007-s3",
+   "title": "The Volcano That Ate the Kitchen",
+   "genre": "humor",
+   "words": 381,
+   "text": [
+    "My little brother Theo decided to do the classic baking-soda volcano for the fourth-grade science fair, which was fine. The problem was that Theo does not believe in doing anything halfway.",
+    "\"Everybody does a small volcano,\" he told me at dinner, with the seriousness of a general planning a battle. \"Mine is going to be scientifically significant.\"",
+    "I am in eighth grade, so naturally my parents assigned me to \"help,\" which meant \"prevent disasters.\" I failed.",
+    "Theo spent a week building the volcano out of chicken wire and papier-mâché until it was nearly three feet tall and took up most of the kitchen table. He painted it brown with red streaks and added plastic dinosaurs around the base because, as he explained, \"it adds drama.\" Then he did the math. If one tablespoon of baking soda made a small eruption, he reasoned, then an entire box would make an eruption that people would talk about for years.",
+    "He was right about that part.",
+    "On the night before the fair, he insisted on a test run. Our parents were at a meeting. I was supposed to be supervising, but I was also texting my friend, which in hindsight was a mistake. Theo poured the whole box of baking soda into the crater, added red food coloring and dish soap \"for foam,\" and then, before I could say anything, emptied a full gallon of vinegar into the top.",
+    "For a second, nothing happened. Then the volcano made a deep gurgling sound, like a giant clearing its throat, and erupted.",
+    "Red foam shot up and hit the ceiling. It poured down the sides, swept the dinosaurs off the table, flowed across the counter, and dripped into the silverware drawer. The dog fled the room. Theo stood in the middle of it, soaked and pink, absolutely delighted.",
+    "\"Scientifically significant!\" he shouted.",
+    "We spent two hours cleaning. Our parents came home to a kitchen that smelled like a pickle factory, and to a long explanation from both of us.",
+    "At the fair, Theo used one tablespoon of baking soda and a sign that read, \"Results may be larger at home.\" He won second place. The judges said his written report on chemical reactions was excellent, especially the section titled \"What Happens When You Use Too Much.\""
+   ],
+   "questions": [
+    {
+     "id": "d007-s3-q1",
+     "type": "open",
+     "q": "At the science fair, Theo used only one tablespoon of baking soda and wrote a section called \"What Happens When You Use Too Much.\" What did Theo learn from the kitchen disaster, and how did he turn a mistake into something useful? Use details from the story.",
+     "guide": "A strong answer explains that Theo learned that more is not always better (the whole box and a gallon of vinegar caused a huge mess) and that he used the experience as real scientific evidence in his report, which helped him win second place. It may mention his humorous sign \"Results may be larger at home\" as proof he could laugh at the mistake."
+    }
+   ]
+  }
+ ]
+}

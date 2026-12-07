@@ -1,0 +1,177 @@
+{
+ "day": 21,
+ "stories": [
+  {
+   "id": "d021-s1",
+   "title": "The Unbreakable Code",
+   "genre": "history-based fiction",
+   "words": 406,
+   "text": [
+    "Pacific Ocean, 1944",
+    "Private Samuel Begay crouched in a foxhole on a volcanic island, his radio pressed to his ear, while explosions shook the black sand around him. He was nineteen. Two years earlier, he had been herding sheep with his grandmother in the Navajo Nation in Arizona. Now he was a Marine, and his language was one of the most important weapons in the war.",
+    "At the start of World War II, the United States had a serious problem. Japanese forces were skilled at breaking American military codes. Every message sent by radio could potentially be intercepted and decoded, revealing troop movements and battle plans. Military leaders needed a code that could not be cracked.",
+    "The answer came from the Navajo language. Navajo was complex, unwritten at the time, and spoken by very few people outside the Navajo Nation. In 1942, the Marine Corps recruited Navajo men to develop a code based on their language. They created words for military terms that had no Navajo equivalent. A tank became \"chay-da-gahi,\" meaning tortoise. A submarine became \"besh-lo,\" meaning iron fish. A bomb became \"a-ye-shi,\" meaning egg.",
+    "Samuel had trained for months to memorize hundreds of these code words. There could be no written notes on the battlefield; everything was kept in memory. A message that took a machine thirty minutes to encode and decode could be transmitted by the code talkers in about twenty seconds.",
+    "That night, a message came through ordering an artillery strike on an enemy position. Samuel translated it instantly and relayed it. Minutes later, the strike landed exactly where it was needed. His commanding officer slapped him on the back.",
+    "The irony was not lost on Samuel. As a boy at a government boarding school, he had been punished for speaking Navajo. Teachers had washed his mouth out with soap and told him to forget his language. Now that same language was helping to win the war.",
+    "The Japanese military never broke the code. But when the war ended, the code talkers were ordered to keep their work secret, because the code might be needed again. For more than twenty years, they could not tell even their families what they had done.",
+    "The program was declassified in 1968. In 2001, the original twenty-nine code talkers were awarded the Congressional Gold Medal. Samuel's grandchildren keep his story alive, telling anyone who asks about the language that once was forbidden, and then became unbreakable."
+   ],
+   "questions": [
+    {
+     "id": "d021-s1-q1",
+     "type": "detail",
+     "q": "Why was the Navajo language a good choice for a military code?",
+     "choices": [
+      "It was the official language of the U.S. military.",
+      "It used the same alphabet as English.",
+      "It was complex, unwritten, and spoken by very few outsiders.",
+      "It was already well known to Japanese forces."
+     ],
+     "answer": 2,
+     "explanation": "The passage says Navajo \"was complex, unwritten at the time, and spoken by very few people.\""
+    },
+    {
+     "id": "d021-s1-q2",
+     "type": "vocabulary_in_context",
+     "q": "\"The irony was not lost on Samuel.\" What is the irony in this situation?",
+     "choices": [
+      "He was afraid of the explosions around him.",
+      "The language he was punished for speaking as a child was now helping win the war.",
+      "He had to memorize hundreds of words.",
+      "His commanding officer slapped him on the back."
+     ],
+     "answer": 1,
+     "explanation": "Irony is when the outcome is the opposite of what you'd expect; his forbidden language became valuable."
+    },
+    {
+     "id": "d021-s1-q3",
+     "type": "cause_effect",
+     "q": "Why couldn't the code talkers tell their families about their work after the war?",
+     "choices": [
+      "Their families didn't speak Navajo.",
+      "They were embarrassed by their role.",
+      "They had forgotten what they did.",
+      "The code was kept secret in case it was needed again."
+     ],
+     "answer": 3,
+     "explanation": "\"The code talkers were ordered to keep their work secret, because the code might be needed again.\""
+    },
+    {
+     "id": "d021-s1-q4",
+     "type": "inference",
+     "q": "Why did the code talkers have to memorize the code instead of writing it down?",
+     "choices": [
+      "Written notes could be captured by the enemy on the battlefield.",
+      "They did not have paper on the island.",
+      "Their officers wanted to test their memory.",
+      "The Navajo language has too many letters to write."
+     ],
+     "answer": 0,
+     "explanation": "Keeping it only in memory protected the code if soldiers or equipment were captured."
+    }
+   ]
+  },
+  {
+   "id": "d021-s2",
+   "title": "Rebuttal",
+   "genre": "realistic fiction",
+   "words": 410,
+   "text": [
+    "Talia joined the debate team because her older brother had been the state champion, and everyone expected her to follow in his footsteps. The problem was that Talia hated arguing. At home, she was the one who agreed to whatever movie everyone else wanted. In class, she rarely raised her hand. The thought of standing in front of judges and attacking someone else's ideas made her stomach twist.",
+    "Her first tournament was a disaster. She was assigned to argue that schools should start later in the morning, a position she actually agreed with. She had good notes. But when her opponent, a confident boy from Lincoln Middle School, stood up and called her arguments \"unrealistic,\" she froze. During her rebuttal, the part where she was supposed to respond to his points, she just read her notes again, word for word. She lost.",
+    "Afterward, her coach, Mr. Feld, found her sitting alone in the hallway. \"You know what your problem is?\" he said. \"You think debate is about fighting.\"",
+    "\"Isn't it?\"",
+    "\"No. It's about listening.\" He sat down beside her. \"Your opponent said your plan was unrealistic. Did you hear why?\"",
+    "Talia thought. \"He said buses would cost more.\"",
+    "\"Right. So you don't attack him. You take his point seriously and answer it. Do schools that switched times spend more on buses? Find out. A great debater listens more carefully than anyone else in the room.\"",
+    "That changed everything. For the next month, Talia practiced differently. She watched videos of debates and wrote down what each speaker actually said. She practiced summarizing her opponents' arguments fairly before responding to them. She discovered that she was good at this. Years of quietly listening while her family argued had trained her to notice details others missed.",
+    "At her next tournament, she faced the same boy from Lincoln. He made the bus argument again. This time, Talia stood up calmly. \"My opponent raises a fair concern about costs,\" she said. \"But a study of districts that changed start times found that many adjusted bus schedules without major cost increases, and the benefits to student health outweighed the expenses.\"",
+    "The boy blinked. He hadn't expected her to agree with part of what he said.",
+    "Talia won that round. She didn't become state champion that year, and she never became the loudest person on the team. But she became the one everyone wanted to practice with, because she always understood their arguments better than they did."
+   ],
+   "questions": [
+    {
+     "id": "d021-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of the story?",
+     "choices": [
+      "Talia discovers that careful listening is a strength in debate.",
+      "Talia argues that buses are too expensive.",
+      "Talia decides to quit the debate team.",
+      "Talia becomes the state debate champion."
+     ],
+     "answer": 0,
+     "explanation": "Mr. Feld teaches her debate is about listening, which suits her quiet nature."
+    },
+    {
+     "id": "d021-s2-q2",
+     "type": "detail",
+     "q": "What happened during Talia's first rebuttal?",
+     "choices": [
+      "She refused to speak at all.",
+      "She froze and just read her notes again.",
+      "She called her opponent's arguments unrealistic.",
+      "She won by a large margin."
+     ],
+     "answer": 1,
+     "explanation": "\"She just read her notes again, word for word.\""
+    },
+    {
+     "id": "d021-s2-q3",
+     "type": "character",
+     "q": "How does Talia's quiet personality turn out to help her?",
+     "choices": [
+      "It made her too shy to compete ever again.",
+      "It made her the loudest speaker on the team.",
+      "It helped her memorize her brother's speeches.",
+      "Years of listening helped her notice details others missed."
+     ],
+     "answer": 3,
+     "explanation": "\"Years of quietly listening… had trained her to notice details others missed.\""
+    },
+    {
+     "id": "d021-s2-q4",
+     "type": "theme",
+     "q": "Which theme does the story express?",
+     "choices": [
+      "Arguing loudly is the best way to win.",
+      "It is always better to agree with others.",
+      "A quality that seems like a weakness can become a strength.",
+      "Younger siblings should never compete with older ones."
+     ],
+     "answer": 2,
+     "explanation": "Talia's quietness and listening, which she thought were weaknesses, made her an effective debater."
+    }
+   ]
+  },
+  {
+   "id": "d021-s3",
+   "title": "The Last Bookstore on the Moon",
+   "genre": "science fiction",
+   "words": 418,
+   "text": [
+    "Tranquility City had a population of four thousand, two greenhouses, one hospital, and exactly one bookstore. It was called The Paper Moon, and it was run by an old man named Mr. Abelard, who had carried three hundred paper books with him when he moved from Earth forty years earlier.",
+    "Paper books on the moon were absurdly impractical. Every gram of cargo shipped from Earth cost a fortune, and the colony's library offered millions of digital books for free. Most people thought Mr. Abelard was eccentric at best. But Jun, who was twelve, went to The Paper Moon every Saturday.",
+    "He liked the smell of the books, which was nothing like the filtered, metallic air of the rest of the city. He liked the way the pages crinkled. He liked that each book had a history: a coffee stain, a name written on the inside cover, a note in the margin from someone who had read it decades ago on a planet Jun had never visited.",
+    "One Saturday, Jun arrived to find a sign on the door: CLOSING. Mr. Abelard was sitting inside among stacks of boxes.",
+    "\"The council needs the space for a new water recycler,\" he said. \"And I'm getting old, Jun. I'm going back to Earth to live with my daughter. I can only take a few books.\"",
+    "\"What will happen to the rest?\"",
+    "Mr. Abelard shrugged sadly. \"Recycled, probably. Paper is useful for insulation.\"",
+    "Jun walked home feeling hollow. That night he couldn't sleep. He thought about the margin notes and the names on inside covers, all those people across all those years, and he thought about them being turned into insulation.",
+    "The next morning, he went to see the school principal with a plan. The school had an old storage closet that nobody used. What if it became a reading room? Students could sign up to take care of the books, cataloging them, repairing torn pages, and keeping a logbook where every reader could write a note, just like the margins.",
+    "The principal was doubtful. But Jun had brought a petition signed by forty-three students.",
+    "Three weeks later, Mr. Abelard stood in the doorway of the converted closet, now lined with shelves, before boarding his shuttle to Earth. He looked at the books, then at the logbook on the table, which already had a dozen entries.",
+    "He picked up a pen, opened to a fresh page, and wrote: \"To whoever reads these next: take good care of them. They came a long way.\""
+   ],
+   "questions": [
+    {
+     "id": "d021-s3-q1",
+     "type": "open",
+     "q": "Why are paper books so important to Jun, even though the moon colony offers millions of free digital books? How does he act on those feelings? Use details from the story.",
+     "guide": "A strong answer describes what Jun values: the smell, the feel of pages, and especially each book's history (coffee stains, names, margin notes from people on Earth), which connect him to past readers. He acts by proposing a student reading room, organizing care for the books, creating a logbook for reader notes, and gathering a 43-signature petition. It may connect Mr. Abelard's final note to passing the books' history forward."
+    }
+   ]
+  }
+ ]
+}

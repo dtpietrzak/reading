@@ -1,0 +1,176 @@
+{
+ "day": 4,
+ "stories": [
+  {
+   "id": "d004-s1",
+   "title": "The Case of the Missing Trophy",
+   "genre": "mystery",
+   "words": 371,
+   "text": [
+    "The Riverside Middle School robotics trophy was not beautiful. It was a lopsided silver cup glued to a block of wood, and one handle had been reattached with what looked like chewing gum. But it was the first trophy the robotics club had ever won, and when it disappeared from the display case on Monday morning, the club treated it like a national emergency.",
+    "\"Somebody stole it,\" said Devon, the club president, pacing in front of the empty shelf. \"Probably the Eastfield team. They were furious when they lost.\"",
+    "Nadia, the club's quietest member, was not so sure. She examined the display case carefully. The glass door was unlocked, but it had been unlocked all year because the key had been lost in September. There were no fingerprints on the glass, which was strange, because the glass was always covered in fingerprints from people pointing at the trophy.",
+    "\"Someone cleaned this,\" she said.",
+    "Devon frowned. \"Thieves don't clean.\"",
+    "\"Exactly,\" said Nadia.",
+    "She walked down the hallway, studying the floor. Near the janitor's closet, she found a small curl of silver paint and, a few feet farther, a single drop of dried glue. She knocked on the closet door.",
+    "Mr. Abernathy, the custodian, opened it with a guilty expression. Behind him, on a workbench covered with newspaper, sat the trophy. It looked different. The handle had been properly fixed with metal brackets, the wooden base had been sanded and stained a deep brown, and the cup had been polished until it gleamed.",
+    "\"It was supposed to be a surprise,\" Mr. Abernathy said, rubbing the back of his neck. \"That handle was going to fall off any day. I was going to put it back before first period, but the stain took longer to dry than I expected.\"",
+    "Devon's mouth opened and closed. \"So nobody stole it?\"",
+    "\"Nobody stole it,\" said Nadia.",
+    "Mr. Abernathy carried the trophy back to the case himself, and the club gathered around to admire it. It was still lopsided, but now it looked lopsided on purpose, like a trophy with a history.",
+    "Devon turned to Nadia. \"How did you know it wasn't Eastfield?\"",
+    "Nadia shrugged. \"You were looking for a villain,\" she said. \"I was looking for clues.\""
+   ],
+   "questions": [
+    {
+     "id": "d004-s1-q1",
+     "type": "inference",
+     "q": "Why did the clean glass make Nadia suspect the trophy wasn't stolen?",
+     "choices": [
+      "A thief would not bother to wipe the glass; it suggested someone who cared about the case.",
+      "It showed that the case had been locked the whole time.",
+      "It meant the trophy had never been in the case.",
+      "It proved that the Eastfield team had worn gloves."
+     ],
+     "answer": 0,
+     "explanation": "Nadia notes that \"thieves don't clean,\" pointing to someone careful, like the custodian."
+    },
+    {
+     "id": "d004-s1-q2",
+     "type": "detail",
+     "q": "What clues led Nadia to the janitor's closet?",
+     "choices": [
+      "a note from Mr. Abernathy",
+      "a curl of silver paint and a drop of dried glue",
+      "an Eastfield team badge",
+      "muddy footprints and a broken lock"
+     ],
+     "answer": 1,
+     "explanation": "She found \"a small curl of silver paint\" and \"a single drop of dried glue\" near the closet."
+    },
+    {
+     "id": "d004-s1-q3",
+     "type": "character",
+     "q": "How is Nadia different from Devon in this story?",
+     "choices": [
+      "She wants to blame the Eastfield team.",
+      "She is louder and more confident than Devon.",
+      "She looks carefully at evidence instead of jumping to conclusions.",
+      "She doesn't care about the trophy."
+     ],
+     "answer": 2,
+     "explanation": "Devon immediately blames Eastfield; Nadia says, \"I was looking for clues.\""
+    },
+    {
+     "id": "d004-s1-q4",
+     "type": "vocabulary_in_context",
+     "q": "The trophy now looked \"lopsided on purpose, like a trophy with a history.\" What does \"lopsided\" mean?",
+     "choices": [
+      "very old and valuable",
+      "broken into pieces",
+      "shiny and bright",
+      "uneven, with one side different from the other"
+     ],
+     "answer": 3,
+     "explanation": "The trophy is crooked, with one handle reattached; \"lopsided\" means uneven."
+    }
+   ]
+  },
+  {
+   "id": "d004-s2",
+   "title": "The Clever Octopus",
+   "genre": "nonfiction narrative",
+   "words": 395,
+   "text": [
+    "In an aquarium in New Zealand, staff kept noticing something strange. Every few nights, the lights over one of the tanks would short out. After some detective work, they discovered the culprit: an octopus named Sid had learned to climb to the top of his tank and squirt water directly at the light fixture, apparently because he disliked the brightness.",
+    "Stories like this have made octopuses famous as some of the most intelligent animals in the ocean. Octopuses can open jars, solve simple puzzles, and recognize individual humans. In some aquariums, they have learned to escape their tanks at night, visit neighboring tanks for a snack, and return home before morning.",
+    "What makes octopus intelligence especially fascinating is how different it is from our own. Humans and other mammals keep most of their nerve cells in the brain. An octopus, however, has about two-thirds of its neurons in its eight arms. Each arm can taste, touch, and even make some decisions on its own. Scientists have observed an arm continuing to reach for food even while the octopus's main brain seems focused on something else.",
+    "This unusual design may have developed because of how octopuses live. Unlike dolphins or crows, which are also intelligent, octopuses are mostly solitary and live short lives, often only one or two years. They do not learn from parents or groups. Instead, each octopus must figure out the world on its own, quickly. A flexible body with smart arms helps them hunt, hide, and solve problems in a dangerous environment full of predators.",
+    "Octopuses are also masters of disguise. Special cells in their skin allow them to change color and texture in a fraction of a second, blending into rocks, sand, or coral. Some species can even imitate other animals, such as poisonous fish, to scare away attackers.",
+    "Researchers study octopuses not only because they are interesting, but also because they offer clues about how intelligence can develop in very different ways. For a long time, scientists assumed that intelligence required a body and brain like ours. The octopus suggests otherwise. Its intelligence evolved separately, along a completely different path.",
+    "For people who meet an octopus face to face, though, the science matters less than the experience. Many aquarium workers describe the eerie feeling of being studied by a curious creature that seems to be wondering what, exactly, they are."
+   ],
+   "questions": [
+    {
+     "id": "d004-s2-q1",
+     "type": "main_idea",
+     "q": "What is the central idea of the passage?",
+     "choices": [
+      "Octopuses are highly intelligent in ways that are very different from humans.",
+      "Aquariums in New Zealand have frequent electrical problems.",
+      "Octopuses are dangerous animals that should not be kept in aquariums.",
+      "Dolphins and crows are smarter than octopuses."
+     ],
+     "answer": 0,
+     "explanation": "The passage explains octopus intelligence and how it differs from ours, such as neurons in the arms."
+    },
+    {
+     "id": "d004-s2-q2",
+     "type": "detail",
+     "q": "Where are about two-thirds of an octopus's neurons located?",
+     "choices": [
+      "in its eyes",
+      "in its arms",
+      "in its skin",
+      "in its brain"
+     ],
+     "answer": 1,
+     "explanation": "The passage says an octopus \"has about two-thirds of its neurons in its eight arms.\""
+    },
+    {
+     "id": "d004-s2-q3",
+     "type": "cause_effect",
+     "q": "According to the passage, why might octopuses have developed their unusual intelligence?",
+     "choices": [
+      "Aquarium workers trained them to solve puzzles.",
+      "They live in large groups that teach each other.",
+      "They learn many skills from their parents over long lives.",
+      "They live alone and must figure out the world quickly by themselves."
+     ],
+     "answer": 3,
+     "explanation": "Octopuses are \"mostly solitary and live short lives\" and must learn on their own."
+    },
+    {
+     "id": "d004-s2-q4",
+     "type": "author_purpose",
+     "q": "Why does the author begin the passage with the story about Sid?",
+     "choices": [
+      "to explain how aquarium lights work",
+      "to show that octopuses dislike all aquarium workers",
+      "to grab the reader's interest with a surprising example of octopus intelligence",
+      "to warn readers about electrical safety"
+     ],
+     "answer": 2,
+     "explanation": "The anecdote is a memorable hook that introduces the topic of octopus intelligence."
+    }
+   ]
+  },
+  {
+   "id": "d004-s3",
+   "title": "Dust on the Windowsill",
+   "genre": "historical fiction",
+   "words": 393,
+   "text": [
+    "Oklahoma, 1935",
+    "Every morning, Clara wiped the dust from the windowsill, and every afternoon, it came back. It came through the cracks around the door and the gaps beneath the shingles. It settled in the flour bin, the water pail, and the folds of her blanket. Her mother hung wet sheets over the windows to catch it, and by evening the sheets were brown.",
+    "It had not always been like this. Clara could remember, dimly, when the wheat stood tall and gold around their farmhouse and her father whistled on his way to the fields. Then the rain stopped coming. The plowed soil dried out and turned to powder, and the wind began lifting it into the sky in great rolling clouds that blotted out the sun.",
+    "On April 14, the worst storm of all arrived. Clara was walking home from school when the sky to the north turned black, not like a thunderstorm, but like a wall moving across the plains. Birds flew past her in panic. The air crackled with static electricity. She ran the last half mile with her scarf pressed over her mouth, and when she finally stumbled through the door, she could not see her own hand in front of her face.",
+    "They huddled together in the kitchen for hours while the house shook. Her little brother, Sam, coughed until he cried. Her father sat silent, staring at nothing.",
+    "When the storm finally passed, the world was buried. Drifts of dust piled against the fences like snow. The chickens had smothered in their coop. Her father walked out into the field, knelt, and let the dirt run through his fingers.",
+    "That night, Clara heard her parents talking in low voices. Her uncle had written from California. There was work there, he said, picking fruit. It wasn't much, but it was something.",
+    "\"This is our land,\" her father said. \"My father's land.\"",
+    "\"It's not land anymore,\" her mother answered softly. \"It's just dust.\"",
+    "In the morning, her father was gone from the house before dawn. Clara found him standing by the empty field, watching the sunrise. When he came back inside, he did not speak of the storm or the field. He only told Clara to pack what she could carry, and to be gentle with her brother, because it was going to be a long way to California."
+   ],
+   "questions": [
+    {
+     "id": "d004-s3-q1",
+     "type": "open",
+     "q": "Clara's father says, \"This is our land,\" but her mother answers, \"It's not land anymore. It's just dust.\" Why is the decision to leave so hard for the family? Use details from the story to explain both sides.",
+     "guide": "A strong answer explains the father's attachment (it was his father's land, he used to whistle going to the fields, he kneels in the dirt and stands watching the empty field) and the reasons to leave (crops gone, chickens dead, Sam coughing, dust everywhere, a job offer in California). It should show why both feelings make the choice painful."
+    }
+   ]
+  }
+ ]
+}

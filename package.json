@@ -1,0 +1,26 @@
+{
+  "name": "reading",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx --yes serve@14 public -l 5184",
+    "content": "node scripts/build-content.mjs",
+    "sw": "node scripts/gen-sw.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:rules": "npx --yes firebase-tools@latest emulators:exec --only firestore --project demo-reading \"node --test test/rules.emu.mjs\"",
+    "deploy": "npm run content && npm run sw && cf deploy ./public",
+    "deploy:rules": "npx --yes firebase-tools@latest deploy --only firestore:rules,firestore:indexes",
+    "deploy:auth": "npx --yes firebase-tools@latest deploy --only auth",
+    "deploy:all": "npm test && npm run deploy:rules && npm run deploy",
+    "sync-auth-helpers": "scripts/sync-auth-helpers.sh"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "cf": "^1.0.0-rc.1",
+    "firebase": "^13.4.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,174 @@
+{
+ "day": 1,
+ "stories": [
+  {
+   "id": "d001-s1",
+   "title": "The Last Shift at Harbor Light",
+   "genre": "realistic fiction",
+   "words": 414,
+   "text": [
+    "Maya had worked at her grandfather's bait shop every summer since she was ten, but this was the first summer she was allowed to run the register alone. The shop sat at the end of a crooked pier in Harbor Light, a fishing town that smelled permanently of salt, diesel, and frying onions from the diner next door.",
+    "On the last Saturday in August, her grandfather left her in charge while he drove to the hardware store. \"Nothing complicated,\" he said, tapping the cash drawer. \"Count the change twice. Be polite. And if Mr. Pruitt asks for credit, tell him the answer is still no.\"",
+    "The morning was slow. Two tourists bought a postcard and a bag of ice, and a boy about her age bought nightcrawlers with a pile of damp quarters. Maya counted every coin twice, exactly as instructed, and felt unexpectedly proud of the neat stack of receipts growing beside the register.",
+    "Around noon, Mr. Pruitt shuffled in. He was a retired captain with a sunburned neck and a reputation for telling the same three stories. He set a carton of frozen squid on the counter and patted his empty pockets with exaggerated surprise.",
+    "\"Your grandfather lets me settle up on Fridays,\" he said.",
+    "Maya hesitated. She could hear her grandfather's voice, but she could also see Mr. Pruitt's hands, which were trembling slightly, and the frayed edge of his jacket sleeve. She wondered whether \"still no\" was a rule about money or a rule about Mr. Pruitt.",
+    "\"I'm sorry,\" she said finally, keeping her voice gentle. \"I'm not allowed to give credit. But you could leave the squid here in the freezer, and I'll hold it for you until you come back.\"",
+    "Mr. Pruitt studied her for a long moment. Then, unexpectedly, he laughed. \"That's exactly what your grandfather would have said forty years ago,\" he said, \"before he got soft.\" He pulled a folded bill from his shirt pocket, which had apparently not been empty at all, and paid in full.",
+    "When her grandfather returned, Maya told him the whole story. He listened without interrupting, then opened the drawer and counted the bills himself, slowly, twice.",
+    "\"He tests everybody,\" her grandfather said. \"He tested me when I bought this place.\" He closed the drawer and nodded at her. \"You can open by yourself tomorrow.\"",
+    "Maya grinned and turned back to the counter, where the next customer was already waiting. Firm and kind, she decided, were not opposites after all."
+   ],
+   "questions": [
+    {
+     "id": "d001-s1-q1",
+     "type": "main_idea",
+     "q": "What is this story mostly about?",
+     "choices": [
+      "A grandfather decides to sell his bait shop to a neighbor.",
+      "A fishing town struggles after a slow summer season.",
+      "A girl handles a tricky situation on her own and earns more responsibility.",
+      "A girl learns how to catch squid from a retired captain."
+     ],
+     "answer": 2,
+     "explanation": "Maya runs the shop alone, handles Mr. Pruitt's request firmly but kindly, and is trusted to open the next day."
+    },
+    {
+     "id": "d001-s1-q2",
+     "type": "inference",
+     "q": "Why did Mr. Pruitt pretend his pockets were empty?",
+     "choices": [
+      "He wanted to see how Maya would handle a difficult customer.",
+      "He was embarrassed to pay with a large bill.",
+      "He wanted to trick Maya into giving him free squid.",
+      "He had truly forgotten his money at home."
+     ],
+     "answer": 0,
+     "explanation": "He had money all along, and the grandfather says, \"He tests everybody.\""
+    },
+    {
+     "id": "d001-s1-q3",
+     "type": "vocabulary_in_context",
+     "q": "In the sentence \"patted his empty pockets with exaggerated surprise,\" what does \"exaggerated\" most nearly mean?",
+     "choices": [
+      "sudden and frightening",
+      "made to seem bigger than it really is",
+      "honest and sincere",
+      "quiet and hard to notice"
+     ],
+     "answer": 1,
+     "explanation": "Mr. Pruitt was acting; his surprise was overdone, like a performance."
+    },
+    {
+     "id": "d001-s1-q4",
+     "type": "theme",
+     "q": "Which statement best expresses a theme of the story?",
+     "choices": [
+      "Older people should always be given extra help.",
+      "Money is the most important part of running a business.",
+      "Rules are meant to be broken in special cases.",
+      "It is possible to be firm and kind at the same time."
+     ],
+     "answer": 3,
+     "explanation": "The last line says firm and kind \"were not opposites after all,\" which matches how Maya handled the situation."
+    }
+   ]
+  },
+  {
+   "id": "d001-s2",
+   "title": "The Honeybee Census",
+   "genre": "nonfiction narrative",
+   "words": 388,
+   "text": [
+    "Every spring, a few thousand volunteers across North America do something that sounds slightly ridiculous: they stand in gardens and parks and count bees. The effort is part of a growing movement known as community science, in which ordinary people collect data that professional researchers could never gather on their own.",
+    "The reason is simple. Scientists know that many pollinators are in trouble, but they do not always know where, or how fast. A single research team can monitor a handful of sites. Thousands of volunteers, spread across cities, farms, and suburbs, can monitor thousands. Their observations, uploaded through phone apps, create a map of pollinator activity far more detailed than any one lab could produce.",
+    "The work requires patience more than expertise. A typical volunteer chooses a flowering plant, sets a timer for fifteen minutes, and records every insect that lands on it. Beginners are not expected to identify species. Instead, they sort visitors into broad groups: honeybees, bumblebees, other bees, butterflies, and flies. Photos help experts double-check difficult cases later.",
+    "Critics once argued that data from amateurs would be too messy to trust. Researchers responded by building in safeguards. Volunteers complete short training videos, and their counts are compared with those of nearby observers. Results that look suspicious, such as a sudden swarm in a snowy region, are flagged for review. Over time, studies have shown that carefully designed community projects can produce data nearly as reliable as professional surveys.",
+    "The findings have already changed some decisions. In several cities, park managers learned that native wildflowers attracted far more pollinators than the decorative plants they had been using. Some replaced lawns along highways with meadows. Farmers have used regional counts to decide when to plant flowering cover crops that support bees between harvests.",
+    "Perhaps the most surprising result involves the volunteers themselves. Surveys of participants show that many begin to notice insects everywhere, change what they plant in their own yards, and talk to neighbors about pollinators. In other words, the project collects data about bees while also creating people who care about them.",
+    "For anyone who wants to join, the requirements are modest: a timer, a phone, and the willingness to stand still and watch a flower. It turns out that paying close attention, even for fifteen minutes, can be a meaningful contribution to science."
+   ],
+   "questions": [
+    {
+     "id": "d001-s2-q1",
+     "type": "author_purpose",
+     "q": "What is the author's main purpose in writing this passage?",
+     "choices": [
+      "to explain how ordinary volunteers help scientists study pollinators",
+      "to compare honeybees with butterflies",
+      "to entertain readers with a funny story about a bee sting",
+      "to persuade readers to stop using phone apps outdoors"
+     ],
+     "answer": 0,
+     "explanation": "The passage describes how bee counts work, why they are trusted, and what they have accomplished."
+    },
+    {
+     "id": "d001-s2-q2",
+     "type": "detail",
+     "q": "According to the passage, what do beginners do instead of identifying exact species?",
+     "choices": [
+      "They capture insects in jars for experts.",
+      "They count only honeybees.",
+      "They skip any insect they do not recognize.",
+      "They sort insects into broad groups."
+     ],
+     "answer": 3,
+     "explanation": "The passage says beginners \"sort visitors into broad groups\" such as honeybees, bumblebees, and flies."
+    },
+    {
+     "id": "d001-s2-q3",
+     "type": "cause_effect",
+     "q": "What happened as a result of park managers learning about native wildflowers?",
+     "choices": [
+      "They planted more decorative plants.",
+      "Some replaced lawns along highways with meadows.",
+      "They removed all flowers from city parks.",
+      "They stopped allowing volunteers in parks."
+     ],
+     "answer": 1,
+     "explanation": "After learning native wildflowers attracted more pollinators, some managers replaced lawns with meadows."
+    },
+    {
+     "id": "d001-s2-q4",
+     "type": "inference",
+     "q": "Why does the author say the most surprising result \"involves the volunteers themselves\"?",
+     "choices": [
+      "Volunteers turned out to be better scientists than professionals.",
+      "Volunteers are paid more than researchers.",
+      "Taking part changes how volunteers think and act about insects.",
+      "Most volunteers quit after their first fifteen minutes."
+     ],
+     "answer": 2,
+     "explanation": "Participants begin noticing insects, changing their gardens, and talking to neighbors, which goes beyond collecting data."
+    }
+   ]
+  },
+  {
+   "id": "d001-s3",
+   "title": "Signal Lost",
+   "genre": "science fiction",
+   "words": 389,
+   "text": [
+    "The colony ship Perennial had been drifting toward the planet Kessa for ninety-one years, and Ivo had been awake for exactly fourteen of them. Like every child born on board, he had learned the rules before he learned to read: conserve water, respect the quiet hours, and never touch the long-range transmitter.",
+    "The transmitter was the ship's only link to Earth. Every thirty days, the captain recorded a message describing the ship's progress, and every thirty days, a reply arrived, delayed by years of travel but always arriving. The replies were played in the commons, and everyone gathered to listen to voices from a home none of them had seen.",
+    "Then, one month, no reply came.",
+    "At first the adults said it was a delay, a solar storm, a glitch. After the second silent month, the commons grew tense. After the third, people stopped gathering at all. Ivo noticed that his mother had begun saving portions from dinner, and that the engineers worked late with their doors closed.",
+    "Ivo was not supposed to be in the transmitter room, but he had learned a great deal about the ship by being where he was not supposed to be. Late one night, he found the chief engineer, Ana Ruiz, sitting alone in front of the dark console.",
+    "\"Is Earth gone?\" he asked.",
+    "Ana did not send him away. \"We don't know,\" she said. \"The signal could be blocked. Their equipment could be broken. Or they could have simply stopped listening.\" She rubbed her eyes. \"The question I keep asking is whether it matters. In nine years, we land on Kessa whether anyone on Earth is listening or not.\"",
+    "Ivo thought about the commons, which had once been the loudest room on the ship and was now the emptiest. He thought about his mother's careful dinner portions, as if she were preparing for something she would not name.",
+    "He looked at the console, then at the window, where Kessa was a faint blue point among the stars. \"Then maybe we should start sending messages to them instead,\" he said, pointing at the planet. \"The people who will be there. Us, later.\"",
+    "Ana was quiet for so long that Ivo thought he had said something foolish. Then she switched on the recorder and slid it toward him.",
+    "\"Go ahead,\" she said. \"You first.\""
+   ],
+   "questions": [
+    {
+     "id": "d001-s3-q1",
+     "type": "open",
+     "q": "Ivo suggests sending messages to \"us, later\" instead of to Earth. What do you think he means, and why might this idea help the people on the ship? Use details from the story to support your answer.",
+     "guide": "A strong answer explains that Ivo means recording messages for the colonists' own future on Kessa, and connects this to the ship's loss of hope (people stopped gathering, adults worried). It might say the idea gives the crew a new purpose and focuses them on the future they can control rather than the silence from Earth."
+    }
+   ]
+  }
+ ]
+}

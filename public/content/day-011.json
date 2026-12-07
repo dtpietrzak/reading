@@ -1,0 +1,175 @@
+{
+ "day": 11,
+ "stories": [
+  {
+   "id": "d011-s1",
+   "title": "Shelter Saturdays",
+   "genre": "realistic fiction",
+   "words": 396,
+   "text": [
+    "Isaiah signed up to volunteer at the Fairview Animal Shelter because his school required twenty hours of community service, and the shelter was the only place that didn't start before nine in the morning. He expected to spend his Saturdays walking happy dogs and playing with kittens. Instead, on his first day, the volunteer coordinator handed him a mop.",
+    "\"Kennels first,\" said Ms. Ortega. \"Dogs second.\"",
+    "The kennels smelled exactly the way you would expect. Isaiah scrubbed and hosed and refilled water bowls while dozens of dogs barked at him from behind chain-link doors. Some wagged and pressed their noses against the fence. Others stayed in the backs of their kennels, watching him warily.",
+    "One dog didn't bark at all. She was a gray pit bull mix with a notched ear and a card on her door that said \"Luna, 4 years old, shy.\" Every week, she lay in the corner with her back to the door, and every week, nobody stopped at her kennel. Families walking through the shelter passed right by her on their way to the puppies.",
+    "Isaiah started spending his breaks sitting outside her kennel. He didn't try to touch her. He just sat there, sometimes reading, sometimes eating his lunch. Ms. Ortega noticed and told him that shy dogs often needed people to be calm and predictable before they'd trust them.",
+    "By his sixth Saturday, Luna had turned around to face him. By his eighth, she was lying near the door. On his tenth, she stretched out her nose and sniffed his hand through the fence, and then, very cautiously, licked his knuckles.",
+    "Isaiah's twenty hours ended in March. He kept coming anyway.",
+    "In April, a young couple stopped at Luna's kennel. They had a quiet house, they said, no kids, and they had been looking for a calm older dog. Luna hesitated, then walked slowly to the door and pressed her head against the fence, the way she did for Isaiah.",
+    "The couple adopted her that afternoon. Isaiah helped carry her bed to their car. He was happy for her, truly, but the drive home felt quiet.",
+    "The next Saturday, Ms. Ortega met him at the door with a mop and a smile. \"There's a new shy one in Kennel Twelve,\" she said. \"His name is Bruno. He doesn't trust anybody yet.\"",
+    "Isaiah took the mop. \"Kennels first,\" he said."
+   ],
+   "questions": [
+    {
+     "id": "d011-s1-q1",
+     "type": "sequence",
+     "q": "Which shows the correct order of how Luna began to trust Isaiah?",
+     "choices": [
+      "She lay near the door, then licked his hand, then turned away.",
+      "She turned to face him, lay near the door, then sniffed and licked his hand.",
+      "She sniffed his hand, then lay in the corner, then turned to face him.",
+      "She licked his hand, then turned to face him, then lay near the door."
+     ],
+     "answer": 1,
+     "explanation": "The story describes these steps on the sixth, eighth, and tenth Saturdays."
+    },
+    {
+     "id": "d011-s1-q2",
+     "type": "inference",
+     "q": "Why does Isaiah keep volunteering after his required hours are finished?",
+     "choices": [
+      "He wants to adopt every dog himself.",
+      "Ms. Ortega pays him to stay.",
+      "He still needs more hours for school.",
+      "He has come to care about the animals, especially the shy ones."
+     ],
+     "answer": 3,
+     "explanation": "He keeps coming \"anyway\" and stays to help Luna, then Bruno."
+    },
+    {
+     "id": "d011-s1-q3",
+     "type": "detail",
+     "q": "What advice did Ms. Ortega give about shy dogs?",
+     "choices": [
+      "They need people to be calm and predictable before they trust them.",
+      "They should be adopted by families with children.",
+      "They should be kept away from volunteers.",
+      "They need to be trained with loud commands."
+     ],
+     "answer": 0,
+     "explanation": "Ms. Ortega said \"shy dogs often needed people to be calm and predictable.\""
+    },
+    {
+     "id": "d011-s1-q4",
+     "type": "theme",
+     "q": "Which theme best fits the story?",
+     "choices": [
+      "Only puppies deserve good homes.",
+      "People should do the minimum required.",
+      "Patience and quiet kindness can earn trust.",
+      "Volunteering is a waste of time."
+     ],
+     "answer": 2,
+     "explanation": "Isaiah's steady, patient presence slowly helps Luna trust people."
+    }
+   ]
+  },
+  {
+   "id": "d011-s2",
+   "title": "Why Honey Never Spoils",
+   "genre": "nonfiction",
+   "words": 362,
+   "text": [
+    "When archaeologists excavated ancient Egyptian tombs, they found many treasures: gold jewelry, painted coffins, and carved statues. They also found something more surprising: jars of honey, thousands of years old, that were still edible.",
+    "Honey is one of the very few foods that can last almost forever if stored properly. Understanding why requires a closer look at what honey is and how bees make it.",
+    "Bees begin with nectar, a sugary liquid they collect from flowers. Nectar is mostly water. Back at the hive, bees pass the nectar from one to another, adding an enzyme from their bodies that breaks down the sugars. Then they store it in wax cells and fan it with their wings, evaporating much of the water. When the honey is thick enough, they seal each cell with a cap of wax.",
+    "The result is a substance that is very unfriendly to the microorganisms that make food spoil. First, honey contains very little water, usually less than twenty percent. Bacteria and mold need water to grow, and honey's sugars actually pull water out of any microbe that lands in it, drying it out. Second, honey is acidic, which makes it an even harsher environment. Third, the enzyme the bees add produces a small amount of hydrogen peroxide, a chemical that kills many germs.",
+    "Together, these features make honey a natural preservative. People in many ancient cultures understood this, even without knowing the science. Egyptians, Greeks, and others used honey to treat wounds, and some modern hospitals still use specially prepared medical honey for certain injuries.",
+    "There is one important condition. Honey stays safe only as long as it stays sealed and dry. If water gets in, for example from a wet spoon, the balance can change, and the honey may begin to ferment. Over time, honey can also crystallize, becoming thick and grainy. This does not mean it has gone bad. Gently warming the jar will usually turn it smooth again.",
+    "The next time you see a jar of honey in your kitchen, consider that it might still be good long after you are grown up, and perhaps long after that. Few foods can make the same promise."
+   ],
+   "questions": [
+    {
+     "id": "d011-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of this passage?",
+     "choices": [
+      "Honey should always be kept in the refrigerator.",
+      "Ancient Egyptians invented honey.",
+      "Honey's special properties allow it to last for an extremely long time.",
+      "Bees make honey from wax."
+     ],
+     "answer": 2,
+     "explanation": "The passage explains why honey resists spoiling."
+    },
+    {
+     "id": "d011-s2-q2",
+     "type": "cause_effect",
+     "q": "Why can't bacteria easily grow in honey?",
+     "choices": [
+      "Honey has very little water and pulls water out of microbes.",
+      "Bees remove all bacteria by hand.",
+      "Honey contains salt that kills germs.",
+      "Honey is too cold for bacteria."
+     ],
+     "answer": 0,
+     "explanation": "\"Honey's sugars actually pull water out of any microbe that lands in it.\""
+    },
+    {
+     "id": "d011-s2-q3",
+     "type": "detail",
+     "q": "According to the passage, what does crystallized honey mean?",
+     "choices": [
+      "It has spoiled and must be thrown away.",
+      "Water has gotten into the jar.",
+      "It is fake honey.",
+      "It has become grainy but has not gone bad."
+     ],
+     "answer": 3,
+     "explanation": "\"This does not mean it has gone bad. Gently warming the jar will usually turn it smooth again.\""
+    },
+    {
+     "id": "d011-s2-q4",
+     "type": "sequence",
+     "q": "What do bees do right before they seal honey cells with wax?",
+     "choices": [
+      "carry the honey to Egyptian tombs",
+      "fan the honey with their wings to evaporate water",
+      "add hydrogen peroxide from flowers",
+      "collect nectar from flowers"
+     ],
+     "answer": 1,
+     "explanation": "They fan the nectar to evaporate water, and \"when the honey is thick enough, they seal each cell.\""
+    }
+   ]
+  },
+  {
+   "id": "d011-s3",
+   "title": "The Key to the West Gallery",
+   "genre": "mystery",
+   "words": 389,
+   "text": [
+    "The Carlton Museum of Natural History locked its doors at five o'clock, and by five-thirty, the only people left inside were the night guard, Mr. Bell, and thirteen-year-old Rafael, whose mother was the museum's head curator and was working late.",
+    "Rafael was supposed to be doing homework in her office. Instead, he was wandering through the dim halls, saying goodnight to his favorite exhibits: the giant ground sloth skeleton, the meteorite you were allowed to touch, and the glass case of glowing minerals in the West Gallery.",
+    "When he came back, his mother was on the phone, pale and tense. The key to the West Gallery, the only key, which she kept on a ring at her desk, was missing. A shipment of rare gemstones had been moved into the gallery that afternoon for a new exhibit. If the key was lost, the insurance company would require the locks to be replaced and the opening delayed by weeks.",
+    "\"I had it at four o'clock,\" she said. \"I locked the gallery myself and put the key right here.\"",
+    "Rafael's stomach dropped. He had been in the West Gallery. Was there any chance he had picked up the key without realizing it? He checked his pockets. Nothing.",
+    "Mr. Bell searched the office, the hallways, the floor beneath the desk. Rafael's mother called the two assistants who had left at five. Neither had seen it.",
+    "Rafael sat quietly, thinking back over the afternoon. At four-fifteen, he had come into the office to ask for a snack. His mother had been in a hurry, carrying a box of exhibit labels down to the gift shop to be printed. She had taken her coffee mug, her phone, and the box. And she had grabbed something off her desk at the last second: her reading glasses, he'd assumed.",
+    "\"Mom,\" he said slowly. \"When you took the labels to the gift shop, did you take anything else?\"",
+    "She frowned. Then her eyes widened.",
+    "The three of them hurried downstairs. In the gift shop, beside the label printer, sat the box. And inside the box, tangled among the printed cards, was the key ring.",
+    "His mother laughed weakly and hugged him. \"How did you remember that?\"",
+    "Rafael shrugged. \"You always say a good scientist pays attention to details,\" he said. \"I was just paying attention to you.\""
+   ],
+   "questions": [
+    {
+     "id": "d011-s3-q1",
+     "type": "open",
+     "q": "How does Rafael solve the mystery of the missing key? Describe the steps he takes and explain which of his qualities help him. Use details from the story.",
+     "guide": "A strong answer describes Rafael first worrying he took it and checking his pockets, then sitting quietly and replaying the afternoon, remembering that his mother grabbed something from her desk while carrying labels to the gift shop, and asking her about it. Qualities: calm, observant, attentive to details, logical memory. It may connect to his line about paying attention like a scientist."
+    }
+   ]
+  }
+ ]
+}

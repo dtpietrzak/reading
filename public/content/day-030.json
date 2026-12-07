@@ -1,0 +1,172 @@
+{
+ "day": 30,
+ "stories": [
+  {
+   "id": "d030-s1",
+   "title": "The Speech",
+   "genre": "realistic fiction",
+   "words": 417,
+   "text": [
+    "When Mrs. Okafor announced that the eighth-grade class had voted Grace to give the graduation speech, Grace assumed it was a mistake. She was not the class president. She was not the smartest student, or the most popular, or the funniest. She was the girl who sat in the second row, did her homework, and helped people find their lost things.",
+    "\"They chose you because everybody trusts you,\" Mrs. Okafor said. \"That's not nothing.\"",
+    "Grace spent three weeks trying to write the speech. Her first draft was full of big quotes from famous people. It sounded impressive and meant nothing. Her second draft was a list of the class's achievements: the science fair trophy, the canned food drive record, the basketball team's playoff run. It sounded like a newspaper article. She threw both away.",
+    "A week before graduation, she still had nothing. She sat at her kitchen table late at night, staring at a blank page, and started thinking about the small moments instead of the big ones.",
+    "She thought about the day in sixth grade when the power went out during a thunderstorm, and the whole class sang songs in the dark until it came back. She thought about Marcus, who had stuttered so badly in seventh grade that he wouldn't read aloud, and who had volunteered last month to read the morning announcements. She thought about the time the cafeteria served the worst meatloaf in history and the entire grade had staged a silent protest by building a tower out of it. She thought about Ms. Patel, the librarian, who had died in February, and how the class had filled the library with handwritten notes.",
+    "She started writing. This time, the words came easily.",
+    "On graduation night, Grace stood at the podium, her hands shaking. She looked out at her classmates in their blue gowns, at the parents filling the gym bleachers, at the teachers lined up along the wall.",
+    "She did not quote anyone famous. She told stories: the singing in the dark, the meatloaf tower, Marcus's announcements, the notes in the library. People laughed. Some people cried. When she mentioned Ms. Patel, the whole gym went quiet.",
+    "\"We won't remember most of what we learned in these three years,\" she said at the end. \"But we'll remember each other. Let's be the kind of people who are worth remembering.\"",
+    "When she sat down, the applause went on for a long time. Marcus leaned over and whispered, \"Best speech ever,\" without stuttering at all."
+   ],
+   "questions": [
+    {
+     "id": "d030-s1-q1",
+     "type": "detail",
+     "q": "Why did Mrs. Okafor say the class chose Grace?",
+     "choices": [
+      "She was the class president.",
+      "Everyone trusted her.",
+      "She had won the science fair.",
+      "She was the funniest student."
+     ],
+     "answer": 1,
+     "explanation": "Mrs. Okafor said, \"They chose you because everybody trusts you.\""
+    },
+    {
+     "id": "d030-s1-q2",
+     "type": "cause_effect",
+     "q": "Why did Grace throw away her first two drafts?",
+     "choices": [
+      "They sounded impressive or official but didn't feel meaningful.",
+      "She lost them on the bus.",
+      "They contained spelling mistakes.",
+      "Her teacher said they were too short."
+     ],
+     "answer": 0,
+     "explanation": "The first \"sounded impressive and meant nothing\"; the second \"sounded like a newspaper article.\""
+    },
+    {
+     "id": "d030-s1-q3",
+     "type": "inference",
+     "q": "What does Marcus's whisper \"without stuttering at all\" suggest?",
+     "choices": [
+      "He wants to give the next speech.",
+      "He didn't actually listen to the speech.",
+      "He has grown more confident, which connects to the speech's message about the class.",
+      "He was pretending to stutter before."
+     ],
+     "answer": 2,
+     "explanation": "Grace mentioned his growth in her speech, and his fluent whisper shows that confidence."
+    },
+    {
+     "id": "d030-s1-q4",
+     "type": "theme",
+     "q": "What message does Grace's speech express?",
+     "choices": [
+      "Winning trophies is the best part of school.",
+      "People forget their classmates after graduation.",
+      "Students should memorize famous quotes.",
+      "The relationships and shared moments matter more than achievements."
+     ],
+     "answer": 3,
+     "explanation": "She says, \"We won't remember most of what we learned… But we'll remember each other.\""
+    }
+   ]
+  },
+  {
+   "id": "d030-s2",
+   "title": "Fixing the Eye in the Sky",
+   "genre": "nonfiction narrative",
+   "words": 391,
+   "text": [
+    "In April 1990, NASA launched the Hubble Space Telescope into orbit, promising images of the universe sharper than anything ever seen. Astronomers had waited decades for this moment. Above Earth's blurry atmosphere, Hubble was supposed to see distant galaxies with stunning clarity.",
+    "The first images came back fuzzy.",
+    "Engineers quickly discovered the problem. Hubble's main mirror, nearly eight feet across, had been ground to the wrong shape. The error was tiny, about one-fiftieth the thickness of a human hair at the mirror's edge, but in a precision instrument, it was enough to blur every image. A testing device used during manufacturing had been assembled slightly incorrectly, and no one had caught the mistake.",
+    "The telescope that had cost billions of dollars became a national joke. Late-night comedians mocked it. Some members of Congress questioned whether NASA could be trusted with expensive projects.",
+    "But NASA's engineers refused to give up. Because the mirror's error was so precise and consistent, they realized they could correct it, the same way eyeglasses correct a person's vision. They designed a set of small corrective mirrors, packed into a device about the size of a phone booth, that would intercept the light and fix the blur.",
+    "The challenge was installing it. Hubble orbited about 340 miles above Earth. In December 1993, the space shuttle Endeavour launched with seven astronauts on board for one of the most complex missions NASA had ever attempted. Over five spacewalks, the astronauts worked in bulky suits with clumsy gloves, removing an instrument, installing the corrective optics, replacing solar panels, and upgrading the telescope's main camera. Each task had been practiced for months in a giant underwater training pool.",
+    "Weeks after the mission, the first new images arrived. Scientists gathered around their screens, nervous. Then they saw them: crisp, brilliant pictures of distant stars and galaxies, sharper than they had dreamed. One NASA scientist announced to reporters that \"the trouble with Hubble is over.\"",
+    "Over the following decades, Hubble transformed astronomy. It helped scientists measure the age of the universe, captured images of galaxies billions of light-years away, and discovered that the universe's expansion is speeding up. Its photographs, such as the famous \"Pillars of Creation,\" inspired millions of people around the world.",
+    "Hubble's story began with an embarrassing mistake. It became one of the greatest success stories in the history of science."
+   ],
+   "questions": [
+    {
+     "id": "d030-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of the passage?",
+     "choices": [
+      "Comedians caused NASA to cancel the Hubble project.",
+      "Astronauts practice spacewalks in swimming pools.",
+      "After a flawed start, Hubble was repaired and became one of science's great successes.",
+      "Hubble was a failure that never produced useful images."
+     ],
+     "answer": 2,
+     "explanation": "The passage moves from the mirror flaw to the repair and Hubble's discoveries."
+    },
+    {
+     "id": "d030-s2-q2",
+     "type": "detail",
+     "q": "What caused the flaw in Hubble's mirror?",
+     "choices": [
+      "The mirror was damaged during launch.",
+      "A testing device used in manufacturing was assembled slightly incorrectly.",
+      "Astronauts scratched it during a spacewalk.",
+      "Earth's atmosphere warped the mirror."
+     ],
+     "answer": 1,
+     "explanation": "\"A testing device used during manufacturing had been assembled slightly incorrectly.\""
+    },
+    {
+     "id": "d030-s2-q3",
+     "type": "author_purpose",
+     "q": "Why does the author compare the corrective mirrors to eyeglasses?",
+     "choices": [
+      "to help readers understand how a precise error could be corrected",
+      "to explain how the telescope was launched",
+      "to suggest astronauts needed glasses in space",
+      "to show that the repair was cheap"
+     ],
+     "answer": 0,
+     "explanation": "Like eyeglasses correcting vision, the device corrected the mirror's consistent error."
+    },
+    {
+     "id": "d030-s2-q4",
+     "type": "sequence",
+     "q": "Which event happened last?",
+     "choices": [
+      "Astronauts performed spacewalks to install the corrective optics.",
+      "Engineers discovered the mirror was the wrong shape.",
+      "Hubble was launched into orbit.",
+      "Scientists saw crisp new images of stars and galaxies."
+     ],
+     "answer": 3,
+     "explanation": "The new images arrived \"weeks after the mission,\" after all the other events."
+    }
+   ]
+  },
+  {
+   "id": "d030-s3",
+   "title": "The Interpreter",
+   "genre": "historical fiction",
+   "words": 428,
+   "text": [
+    "The Upper Missouri River, 1805",
+    "Sacagawea carried her son on her back as the expedition's boats pushed slowly upstream. Jean Baptiste was only a few months old, wrapped snugly in a cradleboard, and he slept through most of the long days on the river. The men of the Corps of Discovery had begun calling him \"Pomp,\" and some of the roughest soldiers had started carving him small toys at night by the campfire.",
+    "She was about sixteen years old. Years earlier, as a girl, she had been taken from her Shoshone people by a raiding party and brought far east to the villages of the Hidatsa. Now she was traveling west with Captains Meriwether Lewis and William Clark, who had been sent by President Thomas Jefferson to explore the lands west of the Mississippi and find a route to the Pacific Ocean. Her husband, a French-Canadian trader, had been hired as an interpreter, and Sacagawea came along because the captains knew they would need horses from the Shoshone to cross the mountains. She could speak their language.",
+    "One afternoon in May, a sudden wind struck the boat she was riding in, tipping it sideways. Water poured over the edge. Her husband panicked, but Sacagawea calmly reached into the river and pulled out the floating bundles: journals, instruments, medicine, and papers the expedition could not replace. Days later, Captain Lewis wrote about her courage and named a river after her.",
+    "In August, the expedition finally reached Shoshone lands. The captains met with the chief, and Sacagawea was called in to interpret. As she began to speak, she looked closely at the chief's face, and suddenly she jumped up, threw her blanket around him, and began to cry. The chief was Cameahwait, her brother, whom she had not seen since she was captured.",
+    "Because of that reunion, and her careful interpreting, the Shoshone agreed to trade horses and provide a guide. Without them, the expedition might never have crossed the Rocky Mountains before winter.",
+    "Sacagawea continued all the way to the Pacific Ocean. Her presence, a young mother with a baby, also signaled to other tribes along the route that the expedition came in peace, because war parties did not travel with women and infants.",
+    "When the Corps of Discovery returned in 1806, the men received land and payment for their service. Sacagawea received nothing. But today, her name appears on rivers, mountains, and coins, and historians recognize that the expedition's success depended in part on a teenage mother who knew when to be brave and when to be calm."
+   ],
+   "questions": [
+    {
+     "id": "d030-s3-q1",
+     "type": "open",
+     "q": "The story says the expedition's success depended in part on Sacagawea. Describe at least two ways she contributed to the journey, and explain why her role may have been overlooked at the time. Use details from the story.",
+     "guide": "A strong answer identifies contributions such as rescuing the journals and supplies from the tipping boat, interpreting with the Shoshone and the emotional reunion with her brother that led to horses and a guide, and signaling peace to other tribes by traveling with her baby. It should note she received no land or payment while the men did, suggesting her role was undervalued because she was a young Native woman, and contrast that with modern recognition on rivers, mountains, and coins."
+    }
+   ]
+  }
+ ]
+}

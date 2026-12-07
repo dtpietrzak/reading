@@ -1,0 +1,176 @@
+{
+ "day": 14,
+ "stories": [
+  {
+   "id": "d014-s1",
+   "title": "The Note in the Locker",
+   "genre": "mystery",
+   "words": 407,
+   "text": [
+    "The first note appeared in Simone's locker on a Monday in February. It was folded into a tight square and written in careful block letters: \"YOUR DRAWING OF THE HERON WAS THE BEST THING IN THE ART SHOW.\"",
+    "Simone read it three times. She had entered the art show reluctantly, because her teacher insisted, and her pencil drawing of a heron standing in a marsh had been hung in a dim corner behind the trophy case. She had assumed nobody noticed it.",
+    "On Wednesday, there was a second note: \"YOU SHOULD ENTER THE CITY YOUTH ART CONTEST. DEADLINE IS MARCH 1.\"",
+    "On Friday, a third: \"DON'T LISTEN TO THE PART OF YOUR BRAIN THAT SAYS YOU'RE NOT GOOD ENOUGH.\"",
+    "That one made her sit down on the bench in the locker room. How did someone know about that part of her brain?",
+    "Simone told her best friend, Gabe, who immediately wanted to solve the mystery. \"We need a list of suspects,\" he said, pulling out his phone. \"Who has seen your drawings? Who knows your locker number? Who writes in block letters?\"",
+    "They made a list. It was short. Simone mostly kept her sketchbook to herself. But Gabe noticed something about the notes. They were always written on the same kind of paper: thick, cream-colored, with a slightly rough surface. \"This isn't notebook paper,\" he said. \"This is drawing paper. The expensive kind.\"",
+    "Only one person Simone knew used paper like that: Mrs. Lindgren, the art teacher, who kept a stack of it in a locked cabinet and handed it out only for special projects.",
+    "But Mrs. Lindgren had been the one who made her enter the art show. Why would she send secret notes instead of just saying something?",
+    "Simone went to the art room after school. Mrs. Lindgren was cleaning brushes at the sink. Simone set the three notes on the counter without a word.",
+    "Mrs. Lindgren looked at them, then smiled a little sheepishly. \"When I was your age,\" she said, \"I didn't believe anything my teachers said about my art. I thought they were just being nice because it was their job.\" She dried her hands. \"But I believed anonymous notes. Somebody who didn't have to say anything said it anyway.\"",
+    "Simone entered the city contest. She didn't win first place. But her heron took third, and when it hung in the city library, it was in the brightest spot in the room."
+   ],
+   "questions": [
+    {
+     "id": "d014-s1-q1",
+     "type": "detail",
+     "q": "What clue helped Gabe figure out who wrote the notes?",
+     "choices": [
+      "Someone saw a teacher at Simone's locker.",
+      "The notes were written on expensive drawing paper.",
+      "The notes were signed with initials.",
+      "The notes smelled like paint."
+     ],
+     "answer": 1,
+     "explanation": "Gabe noticed \"This is drawing paper. The expensive kind,\" which only Mrs. Lindgren had."
+    },
+    {
+     "id": "d014-s1-q2",
+     "type": "inference",
+     "q": "Why did Mrs. Lindgren choose to send anonymous notes?",
+     "choices": [
+      "She was too busy to talk to Simone in person.",
+      "She was embarrassed about her own drawings.",
+      "She thought Simone would believe praise more if it didn't seem to come from a teacher doing her job.",
+      "She wanted to trick Simone into joining the art club."
+     ],
+     "answer": 2,
+     "explanation": "She explains that as a student, she believed anonymous notes more than teachers' praise."
+    },
+    {
+     "id": "d014-s1-q3",
+     "type": "character",
+     "q": "Which word best describes Simone at the beginning of the story?",
+     "choices": [
+      "rude",
+      "careless",
+      "overconfident",
+      "unsure of herself"
+     ],
+     "answer": 3,
+     "explanation": "She entered reluctantly, assumed nobody noticed her drawing, and doubted she was \"good enough.\""
+    },
+    {
+     "id": "d014-s1-q4",
+     "type": "theme",
+     "q": "What theme does the story develop?",
+     "choices": [
+      "Encouragement can help someone find the courage to share their talents.",
+      "Secrets always cause trouble between friends.",
+      "Winning first place is the only measure of success.",
+      "Teachers should never praise students."
+     ],
+     "answer": 0,
+     "explanation": "The notes helped Simone enter the contest, and her drawing ended up in \"the brightest spot.\""
+    }
+   ]
+  },
+  {
+   "id": "d014-s2",
+   "title": "Rebuilding the Reef",
+   "genre": "nonfiction",
+   "words": 393,
+   "text": [
+    "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. They protect coastlines from storms, provide food for hundreds of millions of people, and draw tourists from around the world. But in recent decades, many reefs have been badly damaged, and scientists are racing to help them recover.",
+    "Corals may look like colorful rocks or plants, but they are actually animals. Each coral is a colony of tiny creatures called polyps, which build hard skeletons of limestone. Inside the polyps live microscopic algae that produce food through photosynthesis and give corals their bright colors. The relationship benefits both: the coral provides shelter, and the algae provide energy.",
+    "This partnership is delicate. When ocean water becomes too warm for too long, corals become stressed and expel the algae. Without them, the corals turn white, a process called bleaching. Bleached corals are not dead, but they are starving. If the water stays warm, many will die.",
+    "Rising ocean temperatures have caused several massive bleaching events in recent years. Pollution, overfishing, and damage from boats and anchors add to the stress.",
+    "To fight back, scientists and volunteers have started coral gardening. Divers collect small fragments of healthy coral and grow them on underwater \"nurseries,\" frames that look a bit like trees made of plastic pipe. The fragments grow much faster there than they would on a damaged reef. After several months, divers attach the young corals to the reef, often using a special underwater glue or cement.",
+    "Some researchers are going further. They are searching for \"super corals\" that survived bleaching events while others died, and breeding them in labs to create more heat-tolerant reefs. Others are experimenting with playing recordings of healthy reef sounds underwater, which seems to attract young fish that help keep reefs clean.",
+    "Restoration has limits. Experts agree that no amount of gardening can save reefs if ocean temperatures keep rising. Planting coral is a bit like bailing water out of a leaking boat: necessary, but not enough on its own. The long-term solution requires reducing the pollution that is warming the planet.",
+    "Still, restoration buys time. In places like Florida and the Caribbean, some replanted reefs are once again full of fish. For the people working on them, every patch of living coral is proof that damage can be undone."
+   ],
+   "questions": [
+    {
+     "id": "d014-s2-q1",
+     "type": "main_idea",
+     "q": "Which sentence best states the main idea?",
+     "choices": [
+      "Coral reefs are made of colorful rocks.",
+      "Scientists are working to restore damaged coral reefs, though restoration alone cannot solve the problem.",
+      "All coral reefs will disappear within a year.",
+      "Tourists are the main cause of coral bleaching."
+     ],
+     "answer": 1,
+     "explanation": "The passage explains restoration efforts and notes their limits without addressing warming."
+    },
+    {
+     "id": "d014-s2-q2",
+     "type": "cause_effect",
+     "q": "What causes coral bleaching?",
+     "choices": [
+      "Water that stays too warm causes corals to expel their algae.",
+      "Sunlight turns the corals white.",
+      "Fish eat the coral's limestone skeletons.",
+      "Divers attach glue to the corals."
+     ],
+     "answer": 0,
+     "explanation": "When water is too warm, corals \"expel the algae\" and \"turn white.\""
+    },
+    {
+     "id": "d014-s2-q3",
+     "type": "vocabulary_in_context",
+     "q": "Scientists breed corals to make reefs more \"heat-tolerant.\" What does \"heat-tolerant\" mean?",
+     "choices": [
+      "able to change color in heat",
+      "able to produce heat",
+      "afraid of heat",
+      "able to survive warmer temperatures"
+     ],
+     "answer": 3,
+     "explanation": "The goal is corals that can withstand warmer water without dying."
+    },
+    {
+     "id": "d014-s2-q4",
+     "type": "author_purpose",
+     "q": "Why does the author compare planting coral to \"bailing water out of a leaking boat\"?",
+     "choices": [
+      "to suggest that restoration is pointless",
+      "to describe how divers travel to the reef",
+      "to show that restoration helps but doesn't fix the underlying cause",
+      "to explain how boats damage coral reefs"
+     ],
+     "answer": 2,
+     "explanation": "Bailing is \"necessary, but not enough on its own,\" just like restoration without stopping warming."
+    }
+   ]
+  },
+  {
+   "id": "d014-s3",
+   "title": "Through the Golden Door",
+   "genre": "historical fiction",
+   "words": 397,
+   "text": [
+    "Ellis Island, New York, 1907",
+    "Anna Kowalczyk had been on the ship for twelve days, and for twelve days, her mother had made her practice the same sentence in English: \"I am healthy and I can work.\" Anna was eleven. She did not know what most of the words meant, but she knew they mattered.",
+    "The ship's deck was crowded with people as it sailed past the enormous green statue in the harbor. Some cried. Some prayed. An old man near Anna took off his hat and held it against his chest. Anna stared up at the statue's torch and thought she had never seen anything so tall.",
+    "Then they were herded off the ship and into a building that echoed like a church. The Great Hall at Ellis Island was filled with thousands of people speaking dozens of languages. Inspectors in dark uniforms moved along the lines, studying faces, listening to coughs, watching how people walked up the long staircase. Anna's mother squeezed her hand so tightly it hurt. \"Stand straight,\" she whispered in Polish. \"Don't cough.\"",
+    "At the top of the stairs, a doctor lifted Anna's eyelids with a small hook to check for an eye disease. It stung, and her eyes watered, but she did not cry. A few people ahead of them had chalk marks drawn on their coats, a letter that meant they needed more examination. One woman with a chalk mark was led away, sobbing, while her children called after her.",
+    "Anna and her mother reached the final inspector. He asked questions through an interpreter: Where were they going? Did they have money? Did anyone have a job waiting?",
+    "Anna's mother answered carefully. Her brother lived in Chicago. He worked in a meatpacking plant. He had sent the tickets. She had twenty-five dollars sewn inside her coat.",
+    "The inspector looked at Anna. Anna's heart pounded. She took a breath.",
+    "\"I am healthy,\" she said in English, \"and I can work.\"",
+    "The inspector's stern face cracked into a smile. He said something to the interpreter, who laughed. Then he stamped their papers.",
+    "Outside, on the ferry to the city, Anna's mother finally began to cry. Anna leaned against her and watched the statue grow smaller behind them. She did not know yet what America would be like. But she had spoken her first sentence in it, and it had opened the door."
+   ],
+   "questions": [
+    {
+     "id": "d014-s3-q1",
+     "type": "open",
+     "q": "Why do you think Anna's mother made her practice \"I am healthy and I can work\" for twelve days, and why does saying it matter so much to Anna at the end? Use details from the story.",
+     "guide": "A strong answer explains that inspectors checked health and ability to work, and people who seemed sick or unable to support themselves could be held or sent back (chalk marks, the woman led away). The sentence showed readiness for the new life. For Anna, saying it in English was her first words in America and a moment of courage that \"opened the door,\" symbolizing their new beginning."
+    }
+   ]
+  }
+ ]
+}

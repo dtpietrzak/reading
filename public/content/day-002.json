@@ -1,0 +1,177 @@
+{
+ "day": 2,
+ "stories": [
+  {
+   "id": "d002-s1",
+   "title": "The Substitute",
+   "genre": "humor",
+   "words": 405,
+   "text": [
+    "Everyone in Room 214 agreed that Mr. Delgado was the best science teacher in the history of Westbrook Middle School, so when he caught the flu in the middle of the volcano unit, the class prepared for disaster.",
+    "The substitute arrived at 8:02 carrying a briefcase, a thermos, and a potted cactus. She was tall, gray-haired, and wore hiking boots with a formal blazer, a combination that suggested she might be either a retired professor or an adventurer who had gotten lost on the way to a mountain.",
+    "\"I am Dr. Fenwick,\" she announced. \"I am told you are studying volcanoes. I have climbed four of them. Two were active.\"",
+    "Jaylen, who sat in the back and considered himself the class comedian, raised his hand. \"Did any of them erupt while you were on them?\"",
+    "\"Only a small one,\" said Dr. Fenwick, without smiling. \"I lost an eyebrow. It grew back. Mostly.\"",
+    "The class laughed nervously, unsure whether she was joking. Dr. Fenwick ignored them, opened her briefcase, and removed a clear plastic bottle, a box of baking soda, and a jar of something that looked suspiciously like ketchup.",
+    "\"Mr. Delgado left a worksheet,\" she said, holding it up between two fingers as if it were slightly damp. \"We will do it later. First, we will do science.\"",
+    "What followed was the most chaotic and educational hour Room 214 had ever experienced. Dr. Fenwick explained the difference between runny lava and thick lava using ketchup and honey. She demonstrated how gas pressure builds by shaking a bottle of soda and then, with no warning whatsoever, opening it over the classroom sink. She asked questions so quickly that even Jaylen forgot to make jokes and simply tried to keep up.",
+    "At one point, Priya asked what the cactus was for.",
+    "\"Moral support,\" said Dr. Fenwick.",
+    "By the end of the period, the whiteboard was covered in diagrams, the sink smelled faintly of root beer, and the worksheet sat untouched on the desk. Dr. Fenwick handed it out as the bell rang. \"Homework,\" she said. \"You will find it easy now.\"",
+    "She was right. That night, Jaylen finished the worksheet in eleven minutes and then, to his own astonishment, read two extra pages about volcanoes on his phone.",
+    "Mr. Delgado returned the following Monday, pale but cheerful. \"I hope the substitute wasn't too boring,\" he said.",
+    "Room 214 looked at one another. Nobody knew where to begin."
+   ],
+   "questions": [
+    {
+     "id": "d002-s1-q1",
+     "type": "character",
+     "q": "Which word best describes Dr. Fenwick?",
+     "choices": [
+      "shy",
+      "careless",
+      "impatient",
+      "unconventional"
+     ],
+     "answer": 3,
+     "explanation": "She wears hiking boots with a blazer, brings a cactus for \"moral support,\" and teaches with ketchup and soda."
+    },
+    {
+     "id": "d002-s1-q2",
+     "type": "sequence",
+     "q": "What did Dr. Fenwick do right after holding up Mr. Delgado's worksheet?",
+     "choices": [
+      "She told the class about losing an eyebrow.",
+      "She asked Priya to water the cactus.",
+      "She said they would do the worksheet later and started a demonstration.",
+      "She handed out the worksheet as homework."
+     ],
+     "answer": 2,
+     "explanation": "She said, \"We will do it later. First, we will do science,\" and began her demonstrations."
+    },
+    {
+     "id": "d002-s1-q3",
+     "type": "inference",
+     "q": "Why did Jaylen finish the worksheet in only eleven minutes?",
+     "choices": [
+      "The worksheet had only one question on it.",
+      "The demonstrations helped him understand the ideas.",
+      "He copied the answers from Priya.",
+      "Dr. Fenwick gave him the answers before class ended."
+     ],
+     "answer": 1,
+     "explanation": "Dr. Fenwick said, \"You will find it easy now,\" because her lesson had taught the concepts."
+    },
+    {
+     "id": "d002-s1-q4",
+     "type": "author_purpose",
+     "q": "Why does the author end the story with \"Nobody knew where to begin\"?",
+     "choices": [
+      "to show humorously that the class had too much exciting news to explain",
+      "to explain that the students did not like Dr. Fenwick",
+      "to show that the class had forgotten what they learned",
+      "to suggest that Mr. Delgado was still too sick to teach"
+     ],
+     "answer": 0,
+     "explanation": "Mr. Delgado expects a \"boring\" substitute, and the funny ending shows the gap between his guess and what really happened."
+    }
+   ]
+  },
+  {
+   "id": "d002-s2",
+   "title": "The Underground Railroad's Quiet Engineers",
+   "genre": "history-based nonfiction",
+   "words": 387,
+   "text": [
+    "When people imagine the Underground Railroad, they often picture dramatic midnight escapes and narrow chases through the woods. Those moments were real, but much of the network's success depended on something less exciting: careful planning by ordinary people who rarely appear in history books.",
+    "The Underground Railroad was not a railroad, and it was not underground. It was a loose network of free Black communities, formerly enslaved people, and white allies who helped freedom seekers travel north before the Civil War. Because helping escapees was illegal, the network relied on secrecy. Members often knew only the next stop on the route, so that if one person was captured, the whole system would not be exposed.",
+    "Railroad language became a kind of code. Guides were called \"conductors,\" hiding places were \"stations,\" and the people who sheltered travelers were \"stationmasters.\" A message that \"a shipment of goods\" was arriving might actually mean that a family needed food, clothing, and a safe place to rest.",
+    "Many of the network's most important contributors were people who never guided anyone across a river. In Philadelphia, a man named William Still interviewed hundreds of freedom seekers as they passed through the city. He recorded their names, where they had come from, and whom they had left behind. Keeping these records was dangerous, and Still hid them carefully. After slavery ended, his notes helped families separated for years find one another again.",
+    "Others contributed in small but essential ways. Seamstresses sewed disguises. Shopkeepers set aside supplies. Free Black churches raised money for train tickets and boat passage. Sailors carried messages between port cities. None of these acts alone would have freed anyone, but together they formed a chain strong enough to move thousands of people toward freedom.",
+    "Historians estimate that tens of thousands of people escaped slavery through the network over several decades. Each journey required courage from the freedom seekers themselves, who faced enormous risks every mile. But each journey also depended on dozens of unnamed helpers who chose to act despite the danger.",
+    "The story of the Underground Railroad is often told through a few famous heroes, and they deserve that fame. Yet the network also reminds us that history is shaped by people whose names were never written down, and whose courage took the form of patience, organization, and quiet persistence."
+   ],
+   "questions": [
+    {
+     "id": "d002-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of this passage?",
+     "choices": [
+      "The Underground Railroad was a real railroad built underground.",
+      "Most freedom seekers traveled by boat rather than on foot.",
+      "William Still was the only important member of the Underground Railroad.",
+      "The Underground Railroad depended on many ordinary people who worked quietly behind the scenes."
+     ],
+     "answer": 3,
+     "explanation": "The passage focuses on \"careful planning by ordinary people\" and unnamed helpers such as seamstresses, shopkeepers, and record keepers."
+    },
+    {
+     "id": "d002-s2-q2",
+     "type": "cause_effect",
+     "q": "Why did members of the network often know only the next stop on the route?",
+     "choices": [
+      "so that one captured person could not expose the whole system",
+      "because most members could not read maps",
+      "because the routes changed every day",
+      "so that conductors could be paid by the mile"
+     ],
+     "answer": 0,
+     "explanation": "The passage says this was done \"so that if one person was captured, the whole system would not be exposed.\""
+    },
+    {
+     "id": "d002-s2-q3",
+     "type": "detail",
+     "q": "How did William Still's records help people after slavery ended?",
+     "choices": [
+      "They were used to build the first railroad in Philadelphia.",
+      "They proved that the network never existed.",
+      "They helped separated families find one another.",
+      "They were sold to raise money for churches."
+     ],
+     "answer": 2,
+     "explanation": "His notes \"helped families separated for years find one another again.\""
+    },
+    {
+     "id": "d002-s2-q4",
+     "type": "vocabulary_in_context",
+     "q": "In the last paragraph, the author praises the helpers' \"quiet persistence.\" What does \"persistence\" mean?",
+     "choices": [
+      "speaking softly to avoid attention",
+      "continuing steadily despite difficulty",
+      "moving quickly from place to place",
+      "refusing to help others"
+     ],
+     "answer": 1,
+     "explanation": "The helpers kept working for years despite danger, which is what persistence means."
+    }
+   ]
+  },
+  {
+   "id": "d002-s3",
+   "title": "The Map in the Wall",
+   "genre": "mystery",
+   "words": 384,
+   "text": [
+    "When the Okafor family bought the old Lindqvist house on Maple Street, the real estate agent described it as \"full of character,\" which turned out to mean that the stairs creaked, the windows stuck, and the upstairs bathroom had a door that opened by itself whenever a truck drove past.",
+    "Chidi, who was thirteen and had been promised his own room, did not mind any of this. He minded only that the room he was given had wallpaper covered in faded ducks. His mother agreed that the ducks could go, and on the first Saturday in the new house, Chidi began peeling them off in long, satisfying strips.",
+    "Behind the third strip, he found handwriting.",
+    "It was written directly on the plaster in pencil, small and neat: \"For whoever finds this. Count the stairs. Then count again.\" Beneath it was a rough sketch that looked like a map of the house, with an X drawn near the bottom of the main staircase.",
+    "Chidi's older sister, Ada, was unimpressed. \"Somebody's grandpa was bored,\" she said. But she followed him downstairs anyway.",
+    "They counted the stairs: fourteen. Then they counted again, more carefully, and noticed what they had missed the first time. The bottom stair was slightly taller than the others, and its front panel was painted a slightly different shade of white.",
+    "Ada knelt and pressed on the panel. It did not move. Chidi tried sliding it sideways, and with a scrape of old wood, it shifted an inch. Behind it was a narrow space, dusty and dark, containing a metal box no larger than a lunchbox.",
+    "Inside were a stack of letters tied with string, a black-and-white photograph of a girl about Chidi's age standing on the front porch of this very house, and a note on top that read: \"I hid my favorite things here in 1952 so that someone would find them one day. I hope you love this house as much as I did. — Elsa Lindqvist.\"",
+    "Chidi and Ada sat on the bottom stair for a long time, passing the photograph back and forth. The girl in the picture was grinning, holding a kite, squinting into a sun that had set seventy years ago.",
+    "\"We should find out what happened to her,\" Chidi said.",
+    "Ada was already searching on her phone."
+   ],
+   "questions": [
+    {
+     "id": "d002-s3-q1",
+     "type": "open",
+     "q": "How do Chidi's and Ada's feelings about the house change from the beginning of the story to the end? Use at least two details from the story to explain your answer.",
+     "guide": "A strong answer notes that at first the house seems like an annoying old place (creaky stairs, duck wallpaper, Ada calling the note a bored grandpa's joke) and that by the end both siblings feel curious and connected to its history (sitting together with the photo, wanting to find out what happened to Elsa, Ada already searching)."
+    }
+   ]
+  }
+ ]
+}

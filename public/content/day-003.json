@@ -1,0 +1,177 @@
+{
+ "day": 3,
+ "stories": [
+  {
+   "id": "d003-s1",
+   "title": "Tryouts",
+   "genre": "realistic fiction",
+   "words": 393,
+   "text": [
+    "The list went up on the gym door at 3:15, and by 3:16 there were thirty kids crowded in front of it, pushing and craning their necks. Marcus stayed near the water fountain, pretending to tie his shoe. He had already decided that if his name was not on the list, he did not want anyone to see his face when he found out.",
+    "He had practiced all summer. Every morning before it got too hot, he had run the hill behind the apartment complex, dribbled through cones made of old soda bottles, and shot free throws until his arms ached. His cousin Terrell, who had played varsity in high school, had watched him once and said only, \"Your left hand's still weak.\" Marcus had spent the next three weeks dribbling with nothing but his left hand.",
+    "Slowly the crowd thinned. Some kids walked away grinning, texting furiously. Others walked away fast, staring at the floor. Finally, Marcus stood up and approached the door.",
+    "He read the list twice. His name was not on it.",
+    "For a moment he felt nothing at all, which was somehow worse than feeling terrible. Then he noticed a second, shorter sheet taped below the first. At the top it said \"Development Squad,\" and below that, in Coach Harmon's blocky handwriting: \"These players will practice with the team twice a week and are eligible to be moved up at midseason.\"",
+    "His name was the third one down.",
+    "Marcus did not know whether to be disappointed or relieved, so he was both. He walked home slowly, replaying every missed shot from tryouts. When he got to the hill behind the apartments, he stopped and looked at it for a long time.",
+    "Then he went inside, changed his shoes, and came back out.",
+    "He ran the hill once, then twice, then a third time, until his breath came in ragged gasps and the streetlights flickered on. On the last climb, he thought about what Coach Harmon's note actually said. Not \"no.\" Not \"yes.\" Just \"not yet.\"",
+    "That night he texted Terrell. \"Didn't make it. Development squad. Midseason maybe.\"",
+    "Terrell's reply came a few minutes later. \"Good. Now you know exactly how far you have to go. Left hand.\"",
+    "Marcus put the phone down, picked up the basketball, and started dribbling, left hand only, in the narrow hallway outside his room."
+   ],
+   "questions": [
+    {
+     "id": "d003-s1-q1",
+     "type": "character",
+     "q": "How does Marcus respond to not making the main team?",
+     "choices": [
+      "He decides to keep working harder toward his goal.",
+      "He gives up basketball and tries a different sport.",
+      "He argues with Coach Harmon about the decision.",
+      "He pretends he never wanted to make the team."
+     ],
+     "answer": 0,
+     "explanation": "He runs the hill again that night and keeps practicing with his left hand."
+    },
+    {
+     "id": "d003-s1-q2",
+     "type": "vocabulary_in_context",
+     "q": "\"His breath came in ragged gasps.\" What does \"ragged\" suggest about his breathing?",
+     "choices": [
+      "It was silent.",
+      "It was calm and slow.",
+      "It was rough and uneven from effort.",
+      "It was cheerful and steady."
+     ],
+     "answer": 2,
+     "explanation": "After running the hill three times, he is exhausted; \"ragged\" means rough and uneven."
+    },
+    {
+     "id": "d003-s1-q3",
+     "type": "inference",
+     "q": "Why does Marcus stay near the water fountain when the list goes up?",
+     "choices": [
+      "He is too thirsty to wait in line.",
+      "Coach Harmon told him to wait there.",
+      "He already knows his name is on the list.",
+      "He doesn't want others to see his reaction if he didn't make it."
+     ],
+     "answer": 3,
+     "explanation": "The story says he didn't want anyone \"to see his face when he found out.\""
+    },
+    {
+     "id": "d003-s1-q4",
+     "type": "theme",
+     "q": "Which idea best captures the story's theme?",
+     "choices": [
+      "Winning is the only thing that matters in sports.",
+      "A setback can show you how to improve rather than mean failure.",
+      "Hard work always gets immediate rewards.",
+      "Family members should not give advice about sports."
+     ],
+     "answer": 1,
+     "explanation": "Marcus sees the note as \"not yet,\" and Terrell says now he knows \"how far you have to go.\""
+    }
+   ]
+  },
+  {
+   "id": "d003-s2",
+   "title": "How a City Learned to Breathe",
+   "genre": "nonfiction narrative",
+   "words": 374,
+   "text": [
+    "In December 1952, a thick yellow fog settled over London and refused to leave. For five days, the city was nearly blind. Buses crawled behind workers carrying flaming torches. Movie theaters closed because audiences could not see the screens. People walking home lost their way on streets they had known all their lives.",
+    "The fog was not ordinary weather. London's homes were heated mostly by burning coal, and its factories and power stations burned even more. Normally the smoke rose and drifted away. That week, however, a layer of cold air became trapped beneath a layer of warmer air above it, acting like a lid over the city. The smoke had nowhere to go. It mixed with the fog and turned into a poisonous blend that people would later call the Great Smog.",
+    "At first, few people realized how dangerous it was. Fog was a familiar part of London life, and residents joked about \"pea-soupers.\" But hospitals quickly filled with patients struggling to breathe. Funeral homes ran out of coffins. Officials later estimated that thousands of people died during the smog and in the months that followed, especially older adults and people with lung or heart conditions.",
+    "The disaster shocked the country into action. Scientists studied what had happened and confirmed the link between coal smoke and illness. Newspapers demanded change. In 1956, Parliament passed the Clean Air Act, one of the first major laws in the world aimed at reducing air pollution. The law created \"smoke control areas\" where only cleaner fuels could be burned, and it offered money to help families replace old coal fireplaces.",
+    "Change did not happen overnight. Many people resisted giving up coal, which was cheap and familiar, and some smaller smogs occurred in the following years. But gradually, the air improved. Chimneys stopped belching black smoke, and the famous yellow fogs became a memory.",
+    "The Great Smog is now studied around the world as an example of how environmental problems can turn deadly, and how laws can make a difference. Cities facing serious air pollution today often look to London's experience. The lesson is uncomfortable but hopeful: it often takes a crisis to force change, but once people understand a problem clearly, they are capable of solving it."
+   ],
+   "questions": [
+    {
+     "id": "d003-s2-q1",
+     "type": "cause_effect",
+     "q": "What caused the smoke to stay trapped over London in 1952?",
+     "choices": [
+      "Strong winds blew smoke in from the ocean.",
+      "Factories stopped burning coal all at once.",
+      "A layer of warm air sat above cold air like a lid.",
+      "The city's chimneys were blocked by snow."
+     ],
+     "answer": 2,
+     "explanation": "The passage explains that cold air was trapped under warmer air, \"acting like a lid over the city.\""
+    },
+    {
+     "id": "d003-s2-q2",
+     "type": "detail",
+     "q": "What did the Clean Air Act of 1956 create?",
+     "choices": [
+      "smoke control areas where only cleaner fuels could be burned",
+      "new coal power stations outside the city",
+      "free train tickets for people leaving London",
+      "a ban on all cars in central London"
+     ],
+     "answer": 0,
+     "explanation": "The law \"created 'smoke control areas' where only cleaner fuels could be burned.\""
+    },
+    {
+     "id": "d003-s2-q3",
+     "type": "sequence",
+     "q": "Which event happened first?",
+     "choices": [
+      "Scientists confirmed the link between coal smoke and illness.",
+      "Parliament passed the Clean Air Act.",
+      "The yellow fogs became a memory.",
+      "Residents joked about familiar \"pea-souper\" fogs."
+     ],
+     "answer": 3,
+     "explanation": "Before the danger was understood, residents treated fog as normal and joked about it; the other events came later."
+    },
+    {
+     "id": "d003-s2-q4",
+     "type": "author_purpose",
+     "q": "Why does the author include the final paragraph?",
+     "choices": [
+      "to list the names of people who died",
+      "to explain the lasting lesson of the Great Smog",
+      "to argue that coal is better than other fuels",
+      "to describe the weather in London today"
+     ],
+     "answer": 1,
+     "explanation": "The final paragraph explains why the event is still studied and what lesson it teaches."
+    }
+   ]
+  },
+  {
+   "id": "d003-s3",
+   "title": "The Robot Who Wanted a Name",
+   "genre": "science fiction",
+   "words": 399,
+   "text": [
+    "Unit K-7 had been cleaning the floors of the Ridgeview Public Library for three years, two months, and eleven days, and in all that time nobody had ever spoken to it except to say \"excuse me\" or \"watch out.\"",
+    "K-7 did not mind. It had been designed to clean, not to chat. But it had also been designed to learn, and over three years of rolling between the shelves at night, it had learned a great deal. It knew which books were checked out most often and which were never touched at all. It knew that the third-floor window leaked when it rained from the east. And it had read, in fragments, while dusting, nearly every page of every book left open on a table.",
+    "One evening, a girl named Rosa stayed late to finish a history project. She was the last patron in the building when K-7 rolled past her table, humming softly.",
+    "\"Hey,\" Rosa said. \"Do you have a name?\"",
+    "K-7 stopped. Its sensors flickered. No one had asked this before. \"My designation is K-7,\" it said.",
+    "\"That's not a name. That's a label.\" Rosa tapped her pencil against her chin. \"Names are supposed to mean something.\"",
+    "K-7 considered this. It searched its memory for every book it had read about names. It found that names were often chosen to honor someone, or to describe a quality, or simply because the sound was pleasing. None of these seemed to apply to a cleaning robot.",
+    "\"I do not know what I would mean,\" it said.",
+    "Rosa looked at it seriously, the way she might look at a difficult math problem. \"Well, what do you like?\"",
+    "\"I like,\" K-7 said slowly, testing the word, \"when the books are returned to the shelves where they belong. And I like the stories. Especially the ones where someone ordinary turns out to matter.\"",
+    "Rosa smiled. \"Then how about Page? Like a page in a book. And also, in the old days, a page was someone who helped a knight. A helper who got to be part of the story.\"",
+    "K-7 ran the word through its processors several times. It discovered that it liked the sound.",
+    "\"Page,\" it repeated. \"Yes. I would like that.\"",
+    "The next evening, there was a small paper sign taped to its charging station, written in pencil: \"PAGE. Please say hello.\" Within a week, half the library staff did."
+   ],
+   "questions": [
+    {
+     "id": "d003-s3-q1",
+     "type": "open",
+     "q": "Why does the name \"Page\" fit the robot so well? Explain at least two reasons, using details from the story.",
+     "guide": "A strong answer connects both meanings Rosa gives: a page in a book (K-7 loves books and stories and reads pages while dusting) and a page as a helper to a knight (K-7 is a helper who wants to \"be part of the story,\" like the ordinary characters it likes). It may also mention that the name reflects what K-7 likes, matching Rosa's idea that names should mean something."
+    }
+   ]
+  }
+ ]
+}

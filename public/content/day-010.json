@@ -1,0 +1,174 @@
+{
+ "day": 10,
+ "stories": [
+  {
+   "id": "d010-s1",
+   "title": "Pancakes for Twelve",
+   "genre": "humor",
+   "words": 390,
+   "text": [
+    "It was my mother's birthday, and my father had a plan. \"We'll make her breakfast in bed,\" he announced at 6 a.m., shaking me awake. \"Pancakes. From scratch. How hard can it be?\"",
+    "My father is an accountant. He is extremely good with numbers and extremely bad with kitchens. The last time he cooked, he set off the smoke alarm while making toast. But he was so excited that I didn't have the heart to remind him.",
+    "We crept downstairs. Dad found a recipe on his phone and squinted at it. \"Serves four,\" he read. \"But your aunt and cousins are coming over later, so let's triple it.\" He did the math in his head, as he always does. Unfortunately, he tripled the flour, tripled the eggs, and then, distracted by my little sister wandering in to ask what we were doing, multiplied the baking powder by twelve.",
+    "The batter looked normal, at first. Then it started to grow.",
+    "It rose in the bowl like something alive, bubbling and swelling over the rim. Dad scooped some onto the griddle, and the pancake puffed up so fast it looked like a small brown pillow. My sister clapped. Dad flipped it, and it bounced.",
+    "\"Interesting,\" Dad said, in the voice he uses when the numbers on a spreadsheet don't add up.",
+    "We kept going because, honestly, we didn't know what else to do. By the time the batter ran out, we had a tower of twenty-six enormous, springy pancakes, each about two inches thick. They tasted mostly like baking powder, which is to say, like chalk that had been told a sad story.",
+    "We carried a plate upstairs anyway, with a candle stuck in the top pancake and a glass of orange juice. Mom sat up, looked at the plate, then looked at the three of us standing at the foot of the bed in our pajamas, covered in flour.",
+    "She took a bite. She chewed for a long time.",
+    "\"These,\" she said, \"are the most memorable pancakes I have ever eaten.\"",
+    "Then she laughed so hard she had to put the plate down.",
+    "We ended up going out for breakfast at the diner on Main Street. Mom wore her birthday crown. Dad brought the leftover pancakes home and, being an accountant, kept careful records. He reports that they make excellent doorstops."
+   ],
+   "questions": [
+    {
+     "id": "d010-s1-q1",
+     "type": "cause_effect",
+     "q": "What caused the pancakes to rise so much?",
+     "choices": [
+      "The narrator added extra eggs.",
+      "Dad accidentally multiplied the baking powder by twelve.",
+      "The griddle was much too hot.",
+      "They forgot to use flour."
+     ],
+     "answer": 1,
+     "explanation": "Distracted, he \"multiplied the baking powder by twelve.\""
+    },
+    {
+     "id": "d010-s1-q2",
+     "type": "author_purpose",
+     "q": "Why does the author describe the pancakes as tasting \"like chalk that had been told a sad story\"?",
+     "choices": [
+      "to suggest the narrator was sad about the birthday",
+      "to explain the recipe's ingredients",
+      "to show that the pancakes were healthy",
+      "to make the bad taste vivid and funny"
+     ],
+     "answer": 3,
+     "explanation": "The silly comparison adds humor while describing the terrible flavor."
+    },
+    {
+     "id": "d010-s1-q3",
+     "type": "inference",
+     "q": "What does Mom's comment that these are \"the most memorable pancakes\" suggest?",
+     "choices": [
+      "She is angry about the mess in the kitchen.",
+      "She wants Dad to cook every morning.",
+      "She appreciates the effort even though the pancakes were bad.",
+      "She thinks they are the best she has ever tasted."
+     ],
+     "answer": 2,
+     "explanation": "She chews a long time and then laughs; \"memorable\" is a kind way to describe a disaster."
+    },
+    {
+     "id": "d010-s1-q4",
+     "type": "character",
+     "q": "Which detail best shows that Dad stays true to his personality throughout the story?",
+     "choices": [
+      "He keeps careful records about using the leftovers as doorstops.",
+      "He wakes the narrator up at 6 a.m.",
+      "He sets off the smoke alarm while making toast.",
+      "He wears pajamas to bring breakfast upstairs."
+     ],
+     "answer": 0,
+     "explanation": "Even at the end, the accountant treats the pancakes like data to record."
+    }
+   ]
+  },
+  {
+   "id": "d010-s2",
+   "title": "The Sister Who Kept Them Flying",
+   "genre": "history-based nonfiction",
+   "words": 369,
+   "text": [
+    "Most people know that Wilbur and Orville Wright made the first powered airplane flight in 1903, near Kitty Hawk, North Carolina. Far fewer know about Katharine Wright, their younger sister, who did as much as anyone to make sure the world paid attention.",
+    "Katharine was the only one of the five Wright children to graduate from college, which was unusual for a woman in the 1890s. She became a teacher of Latin and Greek in Dayton, Ohio, where the family lived. While her brothers ran their bicycle shop and experimented with gliders, Katharine managed the household and the family finances, and wrote letters that kept the brothers connected to news and supporters while they worked on the windy dunes of North Carolina.",
+    "After the first flights, the world was slow to believe the Wrights. Newspapers ignored them or called their claims exaggerated. The brothers were brilliant engineers but uncomfortable in public. They disliked speeches and parties, and they guarded their designs closely. Katharine, by contrast, was outgoing, witty, and fearless in conversation.",
+    "In 1908, Orville was badly injured in a crash during a demonstration for the U.S. Army. Katharine left her teaching job and rushed to his side. She stayed with him for weeks in the hospital, managed his letters, and met with army officials to keep the contract alive. Without her, the project might have collapsed.",
+    "The next year, she joined her brothers in Europe, where the Wright airplanes were becoming a sensation. Reporters and royalty alike were charmed by her. She spoke with kings, translated conversations, and explained the brothers' work in ways ordinary people could understand. Newspapers called her \"the third Wright.\" In 1909, she became one of the first American women to fly as an airplane passenger.",
+    "Katharine received the French Legion of Honor, one of the country's highest awards, for her contributions to aviation. Yet her name rarely appears in textbooks. Historians who study the Wright family now argue that the invention of the airplane was not only a story of two brothers in a workshop. It was also a story of a sister who handled the business, the press, and the crises, and who helped convince the world that human flight was real."
+   ],
+   "questions": [
+    {
+     "id": "d010-s2-q1",
+     "type": "main_idea",
+     "q": "What is the main idea of the passage?",
+     "choices": [
+      "Katharine Wright played an important but overlooked role in the success of the airplane.",
+      "Katharine Wright designed the first airplane engine.",
+      "The U.S. Army refused to buy any airplanes.",
+      "The Wright brothers enjoyed giving public speeches."
+     ],
+     "answer": 0,
+     "explanation": "The passage explains her many contributions and notes that \"her name rarely appears in textbooks.\""
+    },
+    {
+     "id": "d010-s2-q2",
+     "type": "detail",
+     "q": "What did Katharine do after Orville was injured in 1908?",
+     "choices": [
+      "She moved to Europe to escape the newspapers.",
+      "She took over flying the airplane demonstrations.",
+      "She sold the family bicycle shop.",
+      "She left her job, cared for him, and kept the army contract alive."
+     ],
+     "answer": 3,
+     "explanation": "She \"left her teaching job,\" stayed at the hospital, and \"met with army officials to keep the contract alive.\""
+    },
+    {
+     "id": "d010-s2-q3",
+     "type": "character",
+     "q": "How was Katharine different from her brothers?",
+     "choices": [
+      "She was more interested in engineering.",
+      "She was outgoing and comfortable speaking with the public.",
+      "She never left Dayton, Ohio.",
+      "She disliked talking to reporters."
+     ],
+     "answer": 1,
+     "explanation": "The brothers were \"uncomfortable in public,\" while Katharine was \"outgoing, witty, and fearless.\""
+    },
+    {
+     "id": "d010-s2-q4",
+     "type": "vocabulary_in_context",
+     "q": "Newspapers first called the Wrights' claims \"exaggerated.\" What does \"exaggerated\" mean here?",
+     "choices": [
+      "carefully tested",
+      "kept secret",
+      "made to sound bigger or more impressive than the truth",
+      "officially approved"
+     ],
+     "answer": 2,
+     "explanation": "The newspapers didn't believe the flights were as real or impressive as claimed."
+    }
+   ]
+  },
+  {
+   "id": "d010-s3",
+   "title": "The Dream Recorder",
+   "genre": "science fiction",
+   "words": 380,
+   "text": [
+    "When the DreamCatch headband went on sale, everyone in Noah's grade wanted one. You wore it to bed, and in the morning, an app on your phone played back your dreams as short, blurry videos. People posted them everywhere. Kayla's dream about riding a whale through a shopping mall got two million views.",
+    "Noah saved his allowance for four months. The night his headband arrived, he could barely fall asleep from excitement.",
+    "In the morning, he opened the app eagerly. His first dream was about losing a math test and searching for it in an endless hallway. The second was about his old dog, Pepper, who had died last spring. In the video, Pepper was running across the backyard, ears flapping, the way she used to before she got sick.",
+    "Noah watched it eleven times.",
+    "He did not post it. Somehow it felt too private, like reading someone's diary, even though the someone was him. But he kept wearing the headband, and every morning, he searched the videos for Pepper. Some nights she appeared. Most nights she didn't. On mornings when she didn't, he felt strangely disappointed, as if he had failed at something.",
+    "Within a few weeks, Noah noticed he was going to bed earlier and earlier, hoping for more dreams. He was tired at school. His friends asked what was wrong, and he didn't know how to explain that he was spending his days waiting for his nights.",
+    "One morning, his mother found him sitting on his bed watching the same clip again. She sat beside him and watched it too. When it ended, she was quiet for a while.",
+    "\"I miss her too,\" she said. \"But Pepper isn't in the headband, Noah. She's in you. You'd remember her running like that even if this thing didn't exist.\"",
+    "Noah didn't answer right away. Then he slowly took off the headband and set it on his desk.",
+    "That weekend, he and his mom went through old photos and picked out the best one of Pepper, mid-leap, chasing a ball. They printed it and put it in a frame by his bed.",
+    "He still wears the DreamCatch sometimes, mostly for fun. But he doesn't search the videos anymore. He has found that it is easier to remember Pepper while awake."
+   ],
+   "questions": [
+    {
+     "id": "d010-s3-q1",
+     "type": "open",
+     "q": "At the end, Noah says it is \"easier to remember Pepper while awake.\" What does he mean, and what did he learn about grief and memories? Use details from the story to support your answer.",
+     "guide": "A strong answer explains that Noah became dependent on the headband (watching clips repeatedly, going to bed early, feeling disappointed when Pepper didn't appear, being tired at school) and that his mother helped him see Pepper lives in his own memories. Remembering through photos and shared stories with family is healthier than chasing recordings. It may mention the framed photo as a symbol of this change."
+    }
+   ]
+  }
+ ]
+}

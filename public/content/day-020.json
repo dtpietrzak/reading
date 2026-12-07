@@ -1,0 +1,179 @@
+{
+ "day": 20,
+ "stories": [
+  {
+   "id": "d020-s1",
+   "title": "Field Trip to Nowhere",
+   "genre": "science fiction",
+   "words": 399,
+   "text": [
+    "In 2068, schools no longer took buses on field trips. Instead, students put on lightweight headsets and visited anywhere in the world, or out of it, without leaving their classroom. Mr. Osei's eighth-grade history class had walked through ancient Rome, stood on the deck of the Mayflower, and watched dinosaurs drink from a prehistoric river.",
+    "So when Mr. Osei announced they would be visiting a real place in person, the class was baffled.",
+    "\"In person?\" said Leo. \"Like, with our bodies?\"",
+    "\"With your bodies,\" Mr. Osei confirmed. \"We're going to the old Carver Farm, about twenty minutes away. It's a historic site.\"",
+    "The class groaned. Carver Farm was famous for being boring. The virtual tour, which everyone had taken in fourth grade, showed a red barn, a farmhouse, and a field of corn. It lasted six minutes.",
+    "On the bus, which smelled like old vinyl and engine fuel, Leo complained that his legs were cramped. When they arrived, he complained that it was cold. When they stepped off the bus into the field, he stopped complaining, because his sneakers sank into mud and he was too busy trying to get them out.",
+    "The farm's caretaker, an elderly woman named Mrs. Abernathy, handed each student a pair of work gloves. \"Virtual tours show you what a place looks like,\" she said. \"Today, you'll find out what it feels like.\"",
+    "For the next three hours, they did farm chores the way they had been done two hundred years ago. They pumped water from a well by hand, which took far longer than anyone expected. They carried buckets to the animals. They tried to churn butter and discovered that it took forty minutes of exhausting work to produce a lump the size of a golf ball. Leo was given the job of collecting eggs and was chased across the yard by an extremely offended hen.",
+    "By lunchtime, everyone was muddy, tired, and starving. They ate sandwiches on hay bales while Mrs. Abernathy told stories about the family that had lived there, including a girl their age who had done these chores every single day before walking three miles to school.",
+    "On the bus ride home, nobody put on their headsets. Leo stared out the window at the passing fields.",
+    "\"The virtual tour didn't have the smell,\" he said finally. \"Or the chicken.\"",
+    "Mr. Osei smiled. \"That,\" he said, \"is exactly the point.\""
+   ],
+   "questions": [
+    {
+     "id": "d020-s1-q1",
+     "type": "main_idea",
+     "q": "What is the main point of the story?",
+     "choices": [
+      "Experiencing something in person teaches things a virtual tour cannot.",
+      "Virtual reality is dangerous for students.",
+      "Chickens are aggressive animals.",
+      "Farms are boring places to visit."
+     ],
+     "answer": 0,
+     "explanation": "Mrs. Abernathy says virtual tours show what a place looks like, but in person \"you'll find out what it feels like.\""
+    },
+    {
+     "id": "d020-s1-q2",
+     "type": "character",
+     "q": "How does Leo's attitude change during the story?",
+     "choices": [
+      "He decides he wants to become a farmer.",
+      "He goes from excited to bored.",
+      "He stays angry throughout the whole trip.",
+      "He goes from complaining to thoughtfully appreciating the real experience."
+     ],
+     "answer": 3,
+     "explanation": "Leo complains at first but on the ride home reflects on what the virtual tour lacked."
+    },
+    {
+     "id": "d020-s1-q3",
+     "type": "detail",
+     "q": "What surprised the students about churning butter?",
+     "choices": [
+      "It required a special machine.",
+      "It was faster than buying butter at a store.",
+      "It took forty minutes of hard work to make a small lump.",
+      "Mrs. Abernathy did it for them."
+     ],
+     "answer": 2,
+     "explanation": "\"It took forty minutes of exhausting work to produce a lump the size of a golf ball.\""
+    },
+    {
+     "id": "d020-s1-q4",
+     "type": "author_purpose",
+     "q": "Why does the author include Mrs. Abernathy's story about the girl who did chores and walked to school?",
+     "choices": [
+      "to scare the students into working harder",
+      "to help students understand how hard daily life was for kids long ago",
+      "to describe the route of the bus",
+      "to explain why the farm is closed"
+     ],
+     "answer": 1,
+     "explanation": "The story connects the students' experience to the real lives of children in the past."
+    }
+   ]
+  },
+  {
+   "id": "d020-s2",
+   "title": "The Day the Mountain Moved",
+   "genre": "nonfiction narrative",
+   "words": 372,
+   "text": [
+    "For months in the spring of 1980, Mount St. Helens in Washington State had been warning everyone. Small earthquakes shook the area. Steam and ash puffed from its summit. Most alarming of all, its north side began to bulge outward, swelling by as much as five feet a day as melted rock pushed up from below.",
+    "Scientists from the U.S. Geological Survey monitored the volcano closely. Officials closed the area around the mountain and evacuated nearby residents. Some people refused to leave. The most famous was Harry Truman, an eighty-three-year-old man who had run a lodge on nearby Spirit Lake for more than fifty years. He told reporters that the mountain would not hurt him.",
+    "At 8:32 a.m. on May 18, a magnitude 5.1 earthquake struck beneath the volcano. The bulging north face collapsed in the largest landslide in recorded history. With the weight of the mountainside suddenly removed, the pressurized gas and rock inside exploded outward, sideways, like a shaken soda bottle opened all at once.",
+    "The blast flattened about two hundred and thirty square miles of forest in minutes. Trees a hundred feet tall were knocked down like matchsticks, all pointing away from the mountain. A column of ash rose fifteen miles into the sky and drifted east, turning day into night in towns hundreds of miles away. Mudflows of melted snow and debris roared down river valleys, destroying bridges and homes.",
+    "Fifty-seven people died, including Harry Truman and a young volcanologist named David Johnston, who was monitoring the mountain from a ridge six miles away. His last radio message was: \"Vancouver! Vancouver! This is it!\"",
+    "The death toll could have been far higher. Because scientists had studied the warning signs and officials had closed the area, thousands of people were out of harm's way. The eruption happened on a Sunday morning, when logging crews who would normally have been working in the forest were at home.",
+    "Mount St. Helens transformed volcano science. Researchers learned how a volcano can explode sideways, and they improved methods for predicting eruptions. Today, the area is a national monument, where visitors can watch nature slowly return. Wildflowers bloom in the ash, elk graze on the slopes, and young trees grow among the fallen giants."
+   ],
+   "questions": [
+    {
+     "id": "d020-s2-q1",
+     "type": "sequence",
+     "q": "What happened immediately after the earthquake struck on May 18?",
+     "choices": [
+      "Officials evacuated nearby residents.",
+      "The bulging north face collapsed in an enormous landslide.",
+      "Steam began puffing from the summit.",
+      "Wildflowers began blooming in the ash."
+     ],
+     "answer": 1,
+     "explanation": "The earthquake caused the north face to collapse, which released the explosion."
+    },
+    {
+     "id": "d020-s2-q2",
+     "type": "vocabulary_in_context",
+     "q": "\"The pressurized gas and rock inside exploded outward.\" What does \"pressurized\" mean?",
+     "choices": [
+      "squeezed under great force",
+      "completely empty",
+      "turned into liquid",
+      "cooled down slowly"
+     ],
+     "answer": 0,
+     "explanation": "The comparison to a shaken soda bottle shows the gas was under high pressure."
+    },
+    {
+     "id": "d020-s2-q3",
+     "type": "cause_effect",
+     "q": "Why wasn't the death toll even higher?",
+     "choices": [
+      "The volcano erupted only a small amount of ash.",
+      "Everyone in the area had moved away years earlier.",
+      "Scientists monitored warning signs, officials closed the area, and the eruption came on a Sunday.",
+      "The landslide stopped the explosion."
+     ],
+     "answer": 2,
+     "explanation": "The passage credits monitoring, closures, and the Sunday timing for saving thousands."
+    },
+    {
+     "id": "d020-s2-q4",
+     "type": "author_purpose",
+     "q": "Why does the author end the passage by describing wildflowers, elk, and young trees?",
+     "choices": [
+      "to suggest that the eruption was not very serious",
+      "to explain how volcanoes form",
+      "to encourage readers to hunt elk",
+      "to show that nature is recovering after the disaster"
+     ],
+     "answer": 3,
+     "explanation": "The final paragraph shows recovery and hope after destruction."
+    }
+   ]
+  },
+  {
+   "id": "d020-s3",
+   "title": "In Charge",
+   "genre": "realistic fiction",
+   "words": 399,
+   "text": [
+    "My parents had never left me in charge of my little sister, Mae, for a whole evening. She was three, which is the age when a person is very small but has very large opinions. But on Friday, my parents had a wedding to attend, and our usual babysitter was sick.",
+    "\"You're thirteen,\" my mom said, writing a list on the fridge. \"You can handle three hours. Dinner's in the oven. Bath at seven. Bed at seven-thirty. Call if anything happens.\"",
+    "\"Nothing will happen,\" I said confidently.",
+    "The first hour went perfectly. We ate macaroni and cheese. We built a tower of blocks and knocked it down eleven times. Mae laughed so hard she got hiccups, which made her laugh harder.",
+    "Then, at seven, I announced it was bath time. Mae looked at me with an expression I had never seen before, a mix of disbelief and quiet rebellion. \"No,\" she said. \"You're not the mom.\"",
+    "What followed was forty-five minutes of negotiation. I tried being firm. She hid under the dining table. I tried being sweet. She ran laps around the living room in her socks, shrieking. I offered a cookie, which I knew I wasn't supposed to do. She ate the cookie and still said no.",
+    "I sat down on the floor, exhausted. It occurred to me that I had been thinking about the evening as a battle, and I was losing. So I tried something different. I stopped talking about the bath and started talking about boats.",
+    "\"I wonder,\" I said loudly, to nobody in particular, \"if a rubber duck could sail all the way across the bathtub without sinking.\"",
+    "Mae peeked out from under the table.",
+    "\"I bet it would need a captain,\" I said.",
+    "Ten minutes later, Mae was in the bathtub, wearing a paper hat I'd folded from a magazine, steering a fleet of plastic animals across the bubbles and shouting orders at them. She stayed in the bath so long that her fingers wrinkled.",
+    "By eight-fifteen, she was asleep, forty-five minutes late, holding the rubber duck. I washed the dishes, picked up the blocks, and collapsed on the couch.",
+    "When my parents came home, my mom looked at the clean kitchen and the sleeping toddler and raised her eyebrows. \"How did it go?\"",
+    "I thought about the table, the socks, the cookie, and the duck.",
+    "\"Fine,\" I said. \"She's a good captain.\""
+   ],
+   "questions": [
+    {
+     "id": "d020-s3-q1",
+     "type": "open",
+     "q": "The narrator says, \"I had been thinking about the evening as a battle, and I was losing.\" How does changing this way of thinking help solve the problem? What does this suggest about dealing with young children, or with people in general? Use details from the story.",
+     "guide": "A strong answer explains that firmness, sweetness, and bribery (the cookie) failed because Mae resisted being told what to do, but turning bath time into a game (the rubber duck, captain hat, fleet of animals) let Mae choose to join in. It may generalize that cooperation and creativity often work better than power struggles, and note the narrator's humor and growth (\"She's a good captain\")."
+    }
+   ]
+  }
+ ]
+}

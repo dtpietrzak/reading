@@ -1,0 +1,173 @@
+{
+ "day": 17,
+ "stories": [
+  {
+   "id": "d017-s1",
+   "title": "Grandpa's Tomatoes",
+   "genre": "realistic fiction",
+   "words": 405,
+   "text": [
+    "Every summer for as long as I could remember, Grandpa Walt grew tomatoes. Not a few tomatoes. Forty-two plants, in perfect rows, staked and tied and watered by hand every evening. He grew big red ones for slicing, little yellow ones for snacking, and strange purple ones he called \"Cherokee Purples\" that tasted like summer itself.",
+    "Then, in March, he had a stroke. He came home from the hospital in a wheelchair, his right hand weak and his speech slow. The doctors said he would improve with therapy, but it would take time.",
+    "In May, I found him sitting by the window staring at the empty garden. \"Too late,\" he said, the words coming slowly. \"Should be... planted by now.\"",
+    "I was fourteen and had never grown anything except a bean sprout in a cup for third-grade science. But I said, before I could think about it, \"I'll plant them. You tell me how.\"",
+    "He looked at me for a long time. Then he nodded.",
+    "So that spring, Grandpa Walt became a coach. He sat in his wheelchair at the edge of the garden, and I did the work. He showed me how deep to dig, pointing with his good hand. He made me loosen the roots of each seedling before planting. When I tied the stakes too tight, he shook his head and said, \"Gentle. They grow.\" It was slow. Sometimes he struggled to find the word he wanted, and we both waited until it came.",
+    "By July, we had twenty plants. Not forty-two, but twenty healthy ones, heavy with green fruit. I watered them every evening while Grandpa watched from the porch. He was getting stronger too. He started standing for short periods, holding the porch rail. His speech came faster.",
+    "One evening in August, he pushed himself up from his chair, walked carefully down the porch steps with his cane, and crossed the yard to the garden. It was the farthest he had walked since March. He reached out with his weak right hand, slowly closed his fingers around a ripe purple tomato, and twisted it off the vine.",
+    "He held it up, grinning. \"Cherokee Purple,\" he said, clearly and proudly.",
+    "We ate it right there in the garden, sliced with my pocketknife and sprinkled with salt from a shaker I ran to get. It was warm from the sun and tasted exactly like summer.",
+    "Next year, he says, we'll plant forty-two."
+   ],
+   "questions": [
+    {
+     "id": "d017-s1-q1",
+     "type": "character",
+     "q": "How does Grandpa Walt's role change after his stroke?",
+     "choices": [
+      "He gives up gardening and sells his tools.",
+      "He changes from doing the gardening to coaching his grandchild.",
+      "He becomes angry and refuses to talk about the garden.",
+      "He hires a professional gardener."
+     ],
+     "answer": 1,
+     "explanation": "He sits in his wheelchair and teaches while the narrator does the physical work."
+    },
+    {
+     "id": "d017-s1-q2",
+     "type": "inference",
+     "q": "Why is picking the tomato in August such an important moment?",
+     "choices": [
+      "It means the garden is finished for the year.",
+      "It is the first tomato the narrator has ever eaten.",
+      "It shows that the narrator planted the wrong kind of tomatoes.",
+      "It shows how much Grandpa has recovered, both in walking and using his hand."
+     ],
+     "answer": 3,
+     "explanation": "He walks farther than since March and uses his weak right hand to pick the tomato."
+    },
+    {
+     "id": "d017-s1-q3",
+     "type": "vocabulary_in_context",
+     "q": "When Grandpa says, \"Gentle. They grow,\" what is he telling the narrator about tying the stakes?",
+     "choices": [
+      "Tie them loosely so the plants have room as they get bigger.",
+      "Water the plants more gently.",
+      "Tie them tightly so the plants can't move.",
+      "Use more stakes for each plant."
+     ],
+     "answer": 0,
+     "explanation": "The narrator tied the stakes \"too tight,\" so Grandpa explains the plants need room to grow."
+    },
+    {
+     "id": "d017-s1-q4",
+     "type": "theme",
+     "q": "What theme does the story develop?",
+     "choices": [
+      "After an illness, people should rest and do nothing.",
+      "Gardening is too difficult for young people.",
+      "Working together through hard times can help people heal and grow.",
+      "It is more important to grow many plants than healthy ones."
+     ],
+     "answer": 2,
+     "explanation": "The garden and Grandpa's recovery grow together as they work side by side."
+    }
+   ]
+  },
+  {
+   "id": "d017-s2",
+   "title": "The Milkmaid's Secret",
+   "genre": "history-based nonfiction",
+   "words": 370,
+   "text": [
+    "In the 1700s, smallpox was one of the most feared diseases in the world. It caused high fevers and painful blisters, and it killed roughly three out of every ten people it infected. Survivors were often left with deep scars or blindness. No one knew how to stop it.",
+    "An English country doctor named Edward Jenner noticed something curious. Milkmaids, women who milked cows for a living, seemed to rarely catch smallpox. Many of them had caught a much milder disease called cowpox from the cows they handled. Cowpox caused a few blisters on the hands but little else. Local farmers had long whispered that people who had cowpox couldn't get smallpox, but no one had tested the idea scientifically.",
+    "In May 1796, Jenner decided to try. A milkmaid named Sarah Nelmes came to him with fresh cowpox blisters on her hand. Jenner took a small amount of fluid from one of the blisters and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James developed a mild fever and a small sore, then recovered.",
+    "Six weeks later, Jenner did something that would be considered unthinkable by modern standards: he deliberately exposed James to smallpox. The boy did not get sick. Jenner repeated the test, and again, James remained healthy. The cowpox had protected him.",
+    "Jenner tested his method on more people and published his results in 1798. He called the procedure \"vaccination,\" from the Latin word vacca, meaning cow. Many doctors were skeptical at first. Some cartoonists mocked the idea, drawing people sprouting cow heads after being vaccinated. But the evidence was strong, and vaccination spread across Europe and eventually the world.",
+    "Today, scientists understand why it worked. The cowpox virus is similar enough to smallpox that the body's immune system learns to recognize and fight both. Jenner had no way of knowing this, but his careful observation led him to the right answer.",
+    "Jenner's methods would never be allowed today. Modern medical research follows strict rules to protect volunteers, especially children. But his discovery laid the foundation for an extraordinary achievement. In 1980, after a worldwide vaccination campaign, the World Health Organization declared smallpox completely eradicated, the first human disease ever wiped out."
+   ],
+   "questions": [
+    {
+     "id": "d017-s2-q1",
+     "type": "detail",
+     "q": "What observation led Jenner to his discovery?",
+     "choices": [
+      "Cows never caught any diseases.",
+      "Smallpox only occurred in cities.",
+      "Children recovered from smallpox faster than adults.",
+      "Milkmaids who had caught cowpox rarely got smallpox."
+     ],
+     "answer": 3,
+     "explanation": "He noticed that milkmaids, many of whom had cowpox, \"seemed to rarely catch smallpox.\""
+    },
+    {
+     "id": "d017-s2-q2",
+     "type": "vocabulary_in_context",
+     "q": "Smallpox was \"completely eradicated\" in 1980. What does \"eradicated\" mean?",
+     "choices": [
+      "made more dangerous",
+      "discovered for the first time",
+      "destroyed completely",
+      "studied closely"
+     ],
+     "answer": 2,
+     "explanation": "The sentence says it was \"the first human disease ever wiped out.\""
+    },
+    {
+     "id": "d017-s2-q3",
+     "type": "author_purpose",
+     "q": "Why does the author mention that Jenner's methods \"would never be allowed today\"?",
+     "choices": [
+      "to acknowledge that his experiment on a child broke modern ethical standards",
+      "to suggest that vaccination is illegal today",
+      "to argue that Jenner should not be remembered",
+      "to explain how cowpox spreads"
+     ],
+     "answer": 0,
+     "explanation": "The author notes the important discovery while recognizing that exposing a child to smallpox would be unacceptable now."
+    },
+    {
+     "id": "d017-s2-q4",
+     "type": "sequence",
+     "q": "What did Jenner do immediately after giving James cowpox and waiting for him to recover?",
+     "choices": [
+      "He published his results in a book.",
+      "He exposed James to smallpox to see if he was protected.",
+      "He asked the World Health Organization for help.",
+      "He named the procedure \"vaccination.\""
+     ],
+     "answer": 1,
+     "explanation": "\"Six weeks later, Jenner… deliberately exposed James to smallpox.\""
+    }
+   ]
+  },
+  {
+   "id": "d017-s3",
+   "title": "Inside the Eagle",
+   "genre": "humor",
+   "words": 402,
+   "text": [
+    "When Coach Brennan asked for a volunteer to wear the Eagle costume at the homecoming game, nobody raised a hand. The Eagle costume was legendary at Northridge Middle School, and not in a good way. It was twelve years old, made of matted brown fur and a giant foam head with one droopy eye, and it smelled like a gym bag that had been left in a car all summer.",
+    "I raised my hand. I'm still not entirely sure why. Possibly because I'm too short for the team and too bad at singing for the choir, and I wanted, just once, to be part of the action.",
+    "The costume was worse on the inside. The foam head was so heavy that I had to tilt my whole body to look up. The eyeholes were in the beak, which meant I could see only the ground directly in front of my feet. The wings had no hands, so I couldn't pick anything up. And within ten minutes of putting it on, I was hotter than I had ever been in my life.",
+    "The game began. I danced on the sidelines. I flapped my wings at the crowd. I attempted a cartwheel, which went poorly, and the crowd cheered anyway. Little kids ran up to hug me. It was, against all odds, kind of great.",
+    "Then, in the third quarter, things went wrong.",
+    "A gust of wind caught the foam head and spun it halfway around. Suddenly, I was looking out of the side of the beak, which showed me only a narrow slice of the stands. I staggered sideways, trying to fix it with my handless wings, and walked directly onto the field just as our team was running a play.",
+    "Our quarterback, a tall eighth grader named Marcus, saw a giant confused eagle wobbling toward him and froze. So did the other team's linebacker. For one long, strange second, the whole game stopped.",
+    "Then the crowd erupted with laughter. The referee, struggling not to smile, guided me gently back to the sideline by one wing.",
+    "We won the game by three points. Afterward, the team surrounded me, and Marcus clapped me on the shoulder. \"Best play of the night,\" he said. \"The other team never recovered.\"",
+    "I have worn the Eagle costume to every game since. I have also taped a piece of cardboard inside the head to keep it from spinning."
+   ],
+   "questions": [
+    {
+     "id": "d017-s3-q1",
+     "type": "open",
+     "q": "The narrator says they volunteered because they wanted \"to be part of the action.\" How does being the mascot give the narrator a sense of belonging, even though things go wrong? Use details from the story.",
+     "guide": "A strong answer mentions the narrator's reasons (too short for the team, bad at singing) and how the experience made them part of the school community: kids hugging them, the crowd cheering the failed cartwheel, the team surrounding them after the game, Marcus calling it the \"best play of the night.\" It may note the narrator keeps wearing the costume and fixed the problem with cardboard, showing they embraced the role."
+    }
+   ]
+  }
+ ]
+}

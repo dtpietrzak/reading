@@ -1,0 +1,175 @@
+{
+ "day": 19,
+ "stories": [
+  {
+   "id": "d019-s1",
+   "title": "The Long Flight of the Monarch",
+   "genre": "nonfiction",
+   "words": 388,
+   "text": [
+    "Every autumn, millions of monarch butterflies in the eastern United States and Canada begin one of the most remarkable journeys in the animal world. They fly as far as three thousand miles south to a small area of mountain forests in central Mexico, where they spend the winter clustered together on fir trees by the thousands.",
+    "What makes this migration so extraordinary is that none of the butterflies making the trip has ever been there before. Monarchs that fly south in the fall are the great-great-grandchildren of the ones that left Mexico the previous spring. Somehow, they find their way to the same forests, sometimes even the same trees, that their ancestors used.",
+    "The migrating generation is different from the others. Summer monarchs live only about two to six weeks. But the butterflies that hatch in late summer enter a special state that delays their maturity. They can live up to eight or nine months, long enough to fly to Mexico, survive the winter, and begin the return trip in spring.",
+    "Scientists have spent decades trying to understand how monarchs navigate. Research suggests they use the sun as a compass. Because the sun moves across the sky during the day, the butterflies must also keep track of time. They do this using an internal clock located partly in their antennae. On cloudy days, monarchs may rely on Earth's magnetic field as a backup guide.",
+    "The return journey takes several generations. The butterflies that leave Mexico in March fly north to Texas and the southern states, where they lay eggs on milkweed plants and die. Their children continue farther north, and their grandchildren farther still, until monarchs once again fill the fields of the northern states and Canada by summer.",
+    "Milkweed is essential to this cycle. It is the only plant on which monarchs lay their eggs, and the only food monarch caterpillars can eat. As farms, roads, and suburbs have replaced fields of wild milkweed, the monarch population has fallen sharply in recent decades.",
+    "Many people are now helping by planting milkweed in their gardens, schoolyards, and parks. Citizen scientists tag monarchs with tiny stickers to track their journeys. Each small effort helps protect a migration that has been happening for thousands of years, a journey that no single butterfly completes, but that every generation helps carry on."
+   ],
+   "questions": [
+    {
+     "id": "d019-s1-q1",
+     "type": "main_idea",
+     "q": "What is the central idea of the passage?",
+     "choices": [
+      "Milkweed is dangerous for most animals.",
+      "All butterflies fly to Mexico every winter.",
+      "Monarch butterflies complete an amazing multigenerational migration that depends on milkweed.",
+      "Monarch butterflies live for many years."
+     ],
+     "answer": 2,
+     "explanation": "The passage describes the migration, how it works across generations, and why milkweed matters."
+    },
+    {
+     "id": "d019-s1-q2",
+     "type": "detail",
+     "q": "How do monarchs adjust for the sun's movement across the sky?",
+     "choices": [
+      "They use an internal clock located partly in their antennae.",
+      "They rest whenever the sun moves.",
+      "They follow other birds.",
+      "They fly only at noon."
+     ],
+     "answer": 0,
+     "explanation": "\"They do this using an internal clock located partly in their antennae.\""
+    },
+    {
+     "id": "d019-s1-q3",
+     "type": "cause_effect",
+     "q": "Why has the monarch population fallen sharply?",
+     "choices": [
+      "The forests in Mexico have grown too large.",
+      "Citizen scientists tag too many monarchs.",
+      "Monarchs stopped migrating.",
+      "Farms, roads, and suburbs have replaced fields of wild milkweed."
+     ],
+     "answer": 3,
+     "explanation": "Loss of milkweed, the only plant monarchs lay eggs on, has hurt the population."
+    },
+    {
+     "id": "d019-s1-q4",
+     "type": "inference",
+     "q": "Why does the author call the migration \"a journey that no single butterfly completes\"?",
+     "choices": [
+      "Scientists have never seen monarchs arrive in Mexico.",
+      "The round trip takes several generations, so no one butterfly makes it all.",
+      "Most butterflies die before leaving their home.",
+      "The journey is too long for any insect."
+     ],
+     "answer": 1,
+     "explanation": "The return trip \"takes several generations,\" so each generation completes only part."
+    }
+   ]
+  },
+  {
+   "id": "d019-s2",
+   "title": "Footprints on the Ice",
+   "genre": "mystery",
+   "words": 405,
+   "text": [
+    "The winter Carmen turned thirteen, Lake Wabeno froze so thick that people drove trucks onto it. Her grandfather's ice-fishing shanty sat about a quarter mile from shore, a small wooden hut with a stove, two folding chairs, and a hole cut through the ice.",
+    "On Saturday morning, Carmen and her grandfather trudged out to the shanty and found the door hanging open. Inside, the stove was cold, the tackle box was knocked over, and his favorite fishing rod, a handmade one his own father had built, was gone.",
+    "\"Somebody's been in here,\" Grandpa said, his voice tight.",
+    "Carmen stepped back outside. Fresh snow had fallen overnight, about an inch, so any tracks would be easy to read. She found a set of footprints leading away from the shanty. They were strange: long, narrow, and spaced far apart, with deep marks at the heel and shallow marks at the toe.",
+    "\"Somebody running,\" she said.",
+    "\"Or somebody big,\" said Grandpa.",
+    "But Carmen noticed something else. Between the footprints, there was a faint line in the snow, like something being dragged. And the footprints didn't head toward the shore, where a thief would go. They went toward the middle of the lake.",
+    "They followed the trail for ten minutes. The prints led to another shanty, a newer one painted bright blue. Outside it, a boy about Carmen's age was trying to fix a bent fishing rod with duct tape. It was not Grandpa's handmade rod. It was a cheap store-bought one, snapped in half.",
+    "Grandpa's rod was leaning against the blue shanty's wall.",
+    "The boy saw them and turned red. His name was Tyler, and he explained everything in a rush. His family had just moved to the area. He'd come out early to fish, his rod had broken, and the wind had blown open the door of Grandpa's shanty. He saw the rod inside and borrowed it, dragging his broken one behind him in a sled. He had meant to return it before anyone came. He was wearing his older brother's boots, which were three sizes too big, which explained the strange footprints.",
+    "Grandpa was quiet for a moment. Then he picked up his rod and looked at Tyler's broken one.",
+    "\"That thing's junk,\" he said. \"Come to our shanty. I'll show you how to fish properly. And next time, you ask.\"",
+    "By noon, Tyler had caught his first perch, and Grandpa had a new fishing partner."
+   ],
+   "questions": [
+    {
+     "id": "d019-s2-q1",
+     "type": "detail",
+     "q": "What caused the footprints to look long and narrow with deep heel marks?",
+     "choices": [
+      "Tyler was wearing his brother's boots, which were too big.",
+      "The snow had partly melted.",
+      "Tyler was running as fast as he could.",
+      "The footprints belonged to a large animal."
+     ],
+     "answer": 0,
+     "explanation": "\"He was wearing his older brother's boots, which were three sizes too big.\""
+    },
+    {
+     "id": "d019-s2-q2",
+     "type": "inference",
+     "q": "Why was it important that the footprints led toward the middle of the lake instead of the shore?",
+     "choices": [
+      "It proved the person had fallen through the ice.",
+      "It showed that the person lived on an island.",
+      "A thief would likely head to shore, so the person might be someone still fishing on the lake.",
+      "It meant the person was lost in the snow."
+     ],
+     "answer": 2,
+     "explanation": "Carmen notes \"a thief would go\" toward the shore, suggesting something different happened."
+    },
+    {
+     "id": "d019-s2-q3",
+     "type": "character",
+     "q": "Which word best describes how Grandpa treats Tyler at the end?",
+     "choices": [
+      "indifferent",
+      "generous",
+      "suspicious",
+      "furious"
+     ],
+     "answer": 1,
+     "explanation": "Instead of punishing Tyler, Grandpa offers to teach him to fish."
+    },
+    {
+     "id": "d019-s2-q4",
+     "type": "sequence",
+     "q": "What happened right after Carmen and Grandpa found the open shanty?",
+     "choices": [
+      "Grandpa called the police.",
+      "Tyler apologized and explained what happened.",
+      "Tyler caught his first perch.",
+      "Carmen went outside and examined the footprints in the fresh snow."
+     ],
+     "answer": 3,
+     "explanation": "After finding the shanty disturbed, Carmen \"stepped back outside\" to study the tracks."
+    }
+   ]
+  },
+  {
+   "id": "d019-s3",
+   "title": "Grandma Learns to Text",
+   "genre": "humor",
+   "words": 397,
+   "text": [
+    "My grandmother, Nana Bea, got her first smartphone at age seventy-eight. She had resisted for years, insisting that a landline and a good stamp collection were all any reasonable person needed. But when all her friends at the senior center started sharing photos of their grandchildren in a group chat, she marched into the phone store and bought the biggest phone they had.",
+    "My mother assigned me to teach her. I thought it would take an afternoon. It took the entire winter.",
+    "The first problem was the keyboard. Nana Bea typed with one finger, slowly and with great force, as if she were stamping documents. The second problem was autocorrect. She did not understand that the phone was changing her words, so she sent whatever it suggested. Her first text to me read: \"Hello dearest grandson. I am sending you a large ham.\" I spent ten minutes figuring out that she meant \"a big hug.\"",
+    "The third problem was emojis. Nana Bea discovered them on the second day and fell in love. She used them everywhere, with no regard for their actual meaning. She ended a message about her doctor's appointment with a dancing lady, a pumpkin, and a rocket ship. When my aunt announced she was engaged, Nana Bea replied with a skull.",
+    "\"It's a nice white face,\" she explained when I asked. \"Very peaceful.\"",
+    "Then there was the group chat. Nana Bea did not understand that everyone could see everything. She once sent the entire senior center a voice message of herself singing along to the radio in the car. She sent my mother a picture of her foot, twice, by accident. She asked the group, \"How do I turn this off?\" and received fifty-three replies.",
+    "But she kept trying. Every Sunday, she came over with a list of questions written on an index card. Slowly, she learned. She figured out how to video-call my cousin in college. She learned to send photos of her garden, right-side up. She stopped using the skull, mostly.",
+    "Last week, I got a text from her. It said: \"Thank you for being so patient with your old Nana. I know I am slow. I love you very much.\" It was spelled perfectly, punctuated perfectly, and ended with a single red heart.",
+    "Then, a moment later, a second message arrived: a rocket ship.",
+    "I decided that one meant something too."
+   ],
+   "questions": [
+    {
+     "id": "d019-s3-q1",
+     "type": "open",
+     "q": "The narrator says it took \"the entire winter\" to teach Nana Bea. What do the narrator and Nana Bea each gain from the experience? Use details from the story to explain.",
+     "guide": "A strong answer explains that Nana Bea gains new skills and connection (video calls with a cousin, sharing garden photos, joining her friends' group chat) and that the narrator gains patience, humor, and a closer relationship, shown by her heartfelt thank-you text. It may note that the final rocket ship shows the narrator has come to treasure her quirky style."
+    }
+   ]
+  }
+ ]
+}

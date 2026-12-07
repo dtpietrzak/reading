@@ -1,0 +1,9 @@
+node_modules/
+.cloudflare/
+.wrangler/
+.env*
+firebase-debug.log
+firestore-debug.log
+.firebase/
+.claude/
+*-debug.log
