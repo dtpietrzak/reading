@@ -266,6 +266,7 @@ function renderReport(sessions) {
     <div class="spark-labels muted small"><span>${esc(L.prettyDate(last[0].date))}</span><span>last: ${last.at(-1).pct}%</span></div>` : `<p class="muted">No finished sessions yet.</p>`;
   const used = Math.min(done.length, bankDays);
 
+  parentSessions = sessions;
   view(`<div class="report">
     <h1>Reading report</h1>
     <p class="muted small">Student: ${esc(STUDENT_EMAIL)}</p>
@@ -275,6 +276,7 @@ function renderReport(sessions) {
       <div class="stat"><b>${total ? Math.round((right / total) * 100) + "%" : "—"}</b><span>accuracy</span></div>
       <div class="stat"><b>${done.length ? L.formatDuration(avgMs) : "—"}</b><span>avg time</span></div>
     </div>
+    <button class="btn primary preview-btn" id="preview">${esc(previewLabel(sessions))} →</button>
     <section class="card"><h2>Accuracy by session</h2>${spark}</section>
     <section class="card"><h2>By question type</h2>
       ${ts.length ? ts.map((x) => `<div class="type-row"><span class="tl">${esc(L.TYPE_LABELS[x.t] || x.t)}</span><span class="bar"><i style="width:${x.pct}%"></i></span><span class="tv">${x.right}/${x.total}</span></div>`).join("") : `<p class="muted">Nothing yet.</p>`}
@@ -283,6 +285,64 @@ function renderReport(sessions) {
     ${sessions.length ? sessions.map(sessionCard).join("") : `<p class="muted">No sessions yet.</p>`}
     <p class="muted small center">Story bank: ${used} of ${bankDays} days used${done.length >= bankDays ? " (starting over; add more stories)" : ""}.</p>
   </div>`);
+  $("#preview").onclick = async () => {
+    const day = L.upcomingContentDay(sessions, today, bankDays);
+    const c = await loadContent(day).catch(() => null);
+    if (!c) return toast("Couldn't load the stories.");
+    renderPreview(c, previewLabel(sessions));
+  };
+}
+
+let parentSessions = [];
+
+/** "Today's stories" while today is still open; "Next session" once today's session is finished. */
+function previewLabel(sessions) {
+  const mine = sessions.find((s) => s.date === today);
+  return mine && L.isDone(mine) ? "Read next session's stories" : "Read today's stories";
+}
+
+/** Full story text, collapsible, in the same typography as the student view. */
+function readStory(st) {
+  return `<details class="read-story">
+    <summary>Read story</summary>
+    <article class="story">
+      <p class="genre">${esc(st.genre)}</p>
+      <h2 class="story-title">${esc(st.title)}</h2>
+      ${st.text.map((p) => `<p>${esc(p)}</p>`).join("")}
+    </article>
+  </details>`;
+}
+
+function renderPreview(c, label) {
+  view(`<div class="reader preview">
+    <button class="link-btn back-link" id="back-report">← Back to report</button>
+    <p class="muted small">${label.includes("next") ? "Next session" : "Today's stories"} · Story set ${c.day} · preview only, nothing is saved</p>
+    ${c.stories.map((st, i) => {
+      const isOpen = st.questions.some((q) => q.type === "open");
+      return `<article class="story">
+        <p class="genre">Story ${i + 1} · ${esc(st.genre)}</p>
+        <h1>${esc(st.title)}</h1>
+        ${st.text.map((p) => `<p>${esc(p)}</p>`).join("")}
+      </article>
+      <section class="questions">
+        <h2>${isOpen ? "Open-ended question" : "Questions"}</h2>
+        ${st.questions.map((q, qi) => q.type === "open"
+          ? `<div class="q"><p class="q-text">${esc(q.q)}</p><p class="guide"><b>A strong answer:</b> ${esc(q.guide)}</p></div>`
+          : `<div class="q">
+            <p class="q-text"><span class="qn">${qi + 1}.</span> ${esc(q.q)} <span class="tag">${esc(L.TYPE_LABELS[q.type] || q.type)}</span></p>
+            <ol class="ans-list">
+              ${q.choices.map((ch, ci) => `<li class="ans ${ci === q.answer ? "correct" : ""}"><span class="letter">${LETTERS[ci]}</span><span>${esc(ch)}</span>${ci === q.answer ? `<span class="check" aria-label="correct">✓</span>` : ""}</li>`).join("")}
+            </ol>
+            <p class="why">${esc(q.explanation)}</p>
+          </div>`).join("")}
+      </section>`;
+    }).join("")}
+    <button class="btn" id="back-report-2">← Back to report</button>
+  </div>`);
+  const back = () => { renderReport(parentSessions); scrollTo(0, 0); };
+  $("#back-report").onclick = back;
+  $("#back-report-2").onclick = back;
+  scrollTo(0, 0);
 }
 
 function sessionCard(s) {
@@ -306,6 +366,7 @@ function sessionCard(s) {
     <details>
       <summary>Show every question</summary>
       ${c.stories.map((st) => `<div class="det-story"><h3>${esc(st.title)} <span class="muted small">· ${esc(st.genre)}</span></h3>
+        ${readStory(st)}
         ${st.questions.map((q) => {
           if (q.type === "open") return `<div class="det-q"><p class="small"><b>Open question.</b> ${esc(q.q)}</p><p class="small muted"><b>A strong answer:</b> ${esc(q.guide)}</p></div>`;
           const ch = s.answers?.[q.id];

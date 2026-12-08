@@ -106,3 +106,15 @@ export function sparkPath(values, w = 300, h = 60, padY = 4) {
   const step = values.length > 1 ? w / (values.length - 1) : 0;
   return values.map((v, i) => `${i ? "L" : "M"}${(values.length > 1 ? i * step : w / 2).toFixed(1)},${(padY + (1 - v / 100) * (h - 2 * padY)).toFixed(1)}`).join(" ");
 }
+
+/**
+ * The content day the student will do next, for the parent preview:
+ * today's session if it's in progress today; otherwise the next unfinished day in order
+ * (when today's session is already finished, that's the next session).
+ */
+export function upcomingContentDay(sessions, today, bankDays) {
+  const mine = sessions.find((s) => s.date === today);
+  if (mine && !isDone(mine)) return mine.contentDay;
+  const finished = sessions.filter(isDone).length;
+  return (finished % Math.max(1, bankDays)) + 1;
+}

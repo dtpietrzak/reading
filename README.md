@@ -54,6 +54,10 @@ public/js/config.js   export const STUDENT_EMAIL = "sydneycathleen1@gmail.com";
 
 3. Run `npm test && npm run deploy:rules && npm run deploy`.
 
+## Parents reading the stories
+
+On the report, each session's "Show every question" has a **Read story** toggle above each story's questions, showing the full text. A **Read today's stories** button near the top opens the stories and questions (correct answers marked, with explanations) for the story set the student gets next: today's if it's still open, otherwise the next one. It's read-only; parents never write session data. The stories are static files in `public/content`, so this needs no rules change.
+
 ## How sessions are assigned
 
 - The day follows the **America/Chicago** date. Each day's session is stored in `sessions/{YYYY-MM-DD}`.

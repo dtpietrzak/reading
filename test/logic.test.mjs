@@ -68,3 +68,13 @@ test("trend, durations, words, sparkline", () => {
   const n = L.newSession("2026-12-07", 3, 5);
   assert.deepEqual(Object.keys(n).sort(), ["activeMs", "answers", "contentDay", "date", "finishedAt", "open", "score", "startedAt", "step", "total", "updatedAt"]);
 });
+
+test("upcomingContentDay: today's session if started, else the next one in order", () => {
+  assert.equal(L.upcomingContentDay([], "2026-12-07", 30), 1);
+  const s = [done("2026-12-01", 1), done("2026-12-02", 2)];
+  assert.equal(L.upcomingContentDay(s, "2026-12-07", 30), 3, "today not started: next content");
+  assert.equal(L.upcomingContentDay([...s, { date: "2026-12-07", contentDay: 3, finishedAt: null }], "2026-12-07", 30), 3, "today in progress");
+  assert.equal(L.upcomingContentDay([...s, done("2026-12-07", 3)], "2026-12-07", 30), 4, "today done: next session");
+  const many = Array.from({ length: 30 }, (_, i) => done(L.addDays("2026-01-01", i), i + 1));
+  assert.equal(L.upcomingContentDay(many, "2026-12-07", 30), 1, "wraps after the bank is used");
+});
