@@ -10,8 +10,8 @@
     "test": "node --test \"test/*.test.mjs\"",
     "test:rules": "npx --yes firebase-tools@latest emulators:exec --only firestore --project demo-reading \"node --test test/rules.emu.mjs\"",
     "deploy": "npm run content && npm run sw && cf deploy ./public",
-    "deploy:rules": "npx --yes firebase-tools@latest deploy --only firestore:rules,firestore:indexes",
-    "deploy:auth": "npx --yes firebase-tools@latest deploy --only auth",
+    "deploy:rules": "npx --yes firebase-tools@latest deploy --only firestore:rules,firestore:indexes --project reading-davidp",
+    "deploy:auth": "npx --yes firebase-tools@latest deploy --only auth --project reading-davidp",
     "deploy:all": "npm test && npm run deploy:rules && npm run deploy",
     "sync-auth-helpers": "scripts/sync-auth-helpers.sh"
   },
